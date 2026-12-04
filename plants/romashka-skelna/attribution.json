@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Bertram_Bock.jpg/1280px-Bertram_Bock.jpg",
+    "author": "David Kandel",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bertram_Bock.jpg",
+    "width": 2934,
+    "height": 4935,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Piretrum_K%C3%B6hler.jpg/1280px-Piretrum_K%C3%B6hler.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Piretrum_K%C3%B6hler.jpg",
+    "width": 2841,
+    "height": 3748,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Japanese_Herbal%2C_17th_century_Wellcome_L0030108.jpg/1280px-Japanese_Herbal%2C_17th_century_Wellcome_L0030108.jpg",
+    "author": "Unknown",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_Herbal,_17th_century_Wellcome_L0030108.jpg",
+    "width": 2698,
+    "height": 3934,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bertram_Fuchs.jpg/1280px-Bertram_Fuchs.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bertram_Fuchs.jpg",
+    "width": 2489,
+    "height": 3554,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Hortus_Eystettensis%2C_1640_%28BHL_45339_231%29_-_Classis_Aestiva_79.jpg/1280px-Hortus_Eystettensis%2C_1640_%28BHL_45339_231%29_-_Classis_Aestiva_79.jpg",
+    "author": "Basilius Besler",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hortus_Eystettensis,_1640_(BHL_45339_231)_-_Classis_Aestiva_79.jpg",
+    "width": 2634,
+    "height": 3336,
+    "file": "photo-5.webp"
+  }
+]

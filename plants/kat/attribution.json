@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Catha_edulis_in_Tropengew%C3%A4chsh%C3%A4user_des_Botanischen_Gartens.jpg/1280px-Catha_edulis_in_Tropengew%C3%A4chsh%C3%A4user_des_Botanischen_Gartens.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Catha_edulis_in_Tropengew%C3%A4chsh%C3%A4user_des_Botanischen_Gartens.jpg",
+    "width": 4000,
+    "height": 6000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Catha_edulis_kz01.jpg/1280px-Catha_edulis_kz01.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Catha_edulis_kz01.jpg",
+    "width": 3072,
+    "height": 4608,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/KATY_lmc_8.4.night.jpg/1280px-KATY_lmc_8.4.night.jpg",
+    "author": "Crisufix",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KATY_lmc_8.4.night.jpg",
+    "width": 3024,
+    "height": 4032,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Catha_edulis_kz02.jpg/1280px-Catha_edulis_kz02.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Catha_edulis_kz02.jpg",
+    "width": 4129,
+    "height": 2753,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Detail%2C_Qat_%282142952704%29.jpg/1280px-Detail%2C_Qat_%282142952704%29.jpg",
+    "author": "A. Davey from Where I Live Now: Pacific Northwest",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Detail,_Qat_(2142952704).jpg",
+    "width": 3024,
+    "height": 1998,
+    "file": "photo-5.webp"
+  }
+]

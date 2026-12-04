@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Cinchona_pubescens-IMG_9426.JPG/1280px-Cinchona_pubescens-IMG_9426.JPG",
+    "author": "C T Johansson",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinchona_pubescens-IMG_9426.JPG",
+    "width": 4864,
+    "height": 3648,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cinchona_pubescens_-_Lyman_Plant_House%2C_Smith_College_-_DSC01930.jpg/1280px-Cinchona_pubescens_-_Lyman_Plant_House%2C_Smith_College_-_DSC01930.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinchona_pubescens_-_Lyman_Plant_House,_Smith_College_-_DSC01930.jpg",
+    "width": 3528,
+    "height": 4952,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Cinchona_pubescens-IMG_9425.JPG/1280px-Cinchona_pubescens-IMG_9425.JPG",
+    "author": "C T Johansson",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinchona_pubescens-IMG_9425.JPG",
+    "width": 3648,
+    "height": 3648,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Quinquina_gris_Droguier_ISPB_Lyon_UCBL_1.jpg/1280px-Quinquina_gris_Droguier_ISPB_Lyon_UCBL_1.jpg",
+    "author": "Delphine Montagne",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quinquina_gris_Droguier_ISPB_Lyon_UCBL_1.jpg",
+    "width": 4000,
+    "height": 3000,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Quinquina_gris_Droguier_ISPB_Lyon_UCBL_2.jpg/1280px-Quinquina_gris_Droguier_ISPB_Lyon_UCBL_2.jpg",
+    "author": "Delphine Montagne",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quinquina_gris_Droguier_ISPB_Lyon_UCBL_2.jpg",
+    "width": 4000,
+    "height": 3000,
+    "file": "photo-5.webp"
+  }
+]

@@ -1,0 +1,245 @@
+{
+  "slug": "h-pylori-review",
+  "lang": "en",
+  "title": "H. pylori: Natural Agents Review",
+  "totalSlides": 16,
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "eyebrow": "EVIDENCE-BASED PHYTOTHERAPY · GASTROENTEROLOGY",
+      "title": "H. pylori",
+      "subtitle": "Helicobacter pylori — natural agents as adjuncts to eradication therapy. Scientific review: what research shows about herbal components.",
+      "tags": ["5 natural agents", "H. pylori", "Eradication", "Evidence base"]
+    },
+    {
+      "id": 2,
+      "type": "toc",
+      "title": "OVERVIEW STRUCTURE",
+      "subtitle": "What you will find in this document",
+      "sections": [
+        { "num": "01", "title": "What is H. pylori", "desc": "Mechanism, prevalence, why eradication is mandatory" },
+        { "num": "02", "title": "Natural Agents", "desc": "5 components with scientific data — mechanism and research" },
+        { "num": "03", "title": "Key Research", "desc": "Specific citations: NEJM, Cancer Prev Res, Helicobacter" },
+        { "num": "04", "title": "Evidence Quality", "desc": "Where reliable data exist — and where they are still limited" },
+        { "num": "05", "title": "What to Do", "desc": "Step-by-step plan from positive test to confirmed eradication" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "overview",
+      "title": "H. PYLORI — THE FACTS",
+      "subtitle": "The most common chronic bacterial infection in humans",
+      "intro": "Helicobacter pylori infects ~50% of humanity. Most are asymptomatic carriers. In 10–15%, peptic ulcer disease develops; in 1–2%, gastric adenocarcinoma. The WHO classifies H. pylori as a Group 1 carcinogen. Eradication reduces gastric cancer risk by 35–40%.",
+      "columns": [
+        { "title": "Survival mechanism", "label": "Why the bacterium survives in acid", "desc": "H. pylori produces urease → breaks down urea → NH3 (ammonia) neutralizes acid around the bacterium → a microenvironment at pH ~6. Colonizes the mucus layer of the antrum." },
+        { "title": "Tissue damage", "label": "Pathogenesis pathways", "desc": "CagA protein (virulence factor) disrupts epithelial signaling → inflammation → intestinal metaplasia. VacA toxin causes cellular vacuolization. Together → chronic gastritis → atrophy → cancer." },
+        { "title": "Epidemiology", "label": "Prevalence and risk factors", "desc": "Infection spreads via the fecal-oral route. Most commonly acquired in childhood in families with low socioeconomic status. Global prevalence ~50%; higher in developing countries. Diagnosis: breath test, stool antigen, endoscopy with biopsy." }
+      ],
+      "chain": ["H. pylori colonizes the antrum", "→ Urease + CagA/VacA", "→ Chronic inflammation", "→ Atrophy / metaplasia", "→ Ulcer / gastric cancer"]
+    },
+    {
+      "id": 4,
+      "type": "section-header",
+      "num": "01",
+      "badge": "NATURAL SUPPORT",
+      "title": "Natural Agents in H. pylori",
+      "subtitle": "Five herbal components with scientific data — as adjuncts to antibiotic therapy, not as replacements for eradication."
+    },
+    {
+      "id": 5,
+      "type": "plants",
+      "step": "NATURAL AGENTS · ANTIBACTERIAL ACTION",
+      "subtitle": "Direct activity against H. pylori and its biofilm",
+      "plants": [
+        {
+          "name": "Mastic Gum",
+          "latin": "Pistacia lentiscus",
+          "phase": 1,
+          "compounds": "Triterpenes: masticadienonic acid, oleanolic acid, isomasticadienonic acid. Resin from the Mediterranean mastic tree (Chios island, PDO-certified).",
+          "mechanism": "Direct bactericidal and bacteriostatic activity against H. pylori. Disrupts bacterial cell membrane, blocks urease. Additional anti-inflammatory and cytoprotective effect on the gastric mucosa.",
+          "indication": "H. pylori-associated gastritis, functional dyspepsia — as adjunct to eradication regimens",
+          "study": "Huwez et al. (NEJM, 1998) — landmark study: 99 mg mastic daily for 2 weeks — antibacterial activity demonstrated in vivo against H. pylori."
+        },
+        {
+          "name": "Broccoli / Sulforaphane",
+          "latin": "Brassica oleracea var. italica / Sulforaphane",
+          "phase": 1,
+          "compounds": "Sulforaphane (isothiocyanate from glucoraphanin via myrosinase enzyme). Highest concentration in broccoli sprouts (50–100× higher than mature vegetable).",
+          "mechanism": "Antibacterial activity against H. pylori in vitro and in vivo. Additionally: Nrf2 pathway activation → antioxidant and anti-inflammatory effect. Reduces colonization without inducing resistance.",
+          "indication": "H. pylori infection — as adjunct, for prevention and colonization reduction",
+          "study": "Yanaka et al. (Cancer Prev Res, 2009) — RCT: broccoli sprouts reduced H. pylori colonization and gastric inflammation. 100 g sprouts/day, 8 weeks."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "plants",
+      "step": "NATURAL AGENTS · ANTIMICROBIAL SUPPORT",
+      "subtitle": "Herbal components with proven activity against H. pylori",
+      "plants": [
+        {
+          "name": "Propolis",
+          "latin": "Propolis (bee propolis)",
+          "phase": 1,
+          "compounds": "Flavonoids (quercetin, kaempferol, pinocembrin), caffeic acid phenethyl ester (CAPE), terpenes. Composition varies by botanical source and region.",
+          "mechanism": "Antibacterial activity against H. pylori through disruption of the bacterial cell wall and membrane. Additionally: inhibits urease activity (key survival factor). Anti-inflammatory and immunomodulatory effect.",
+          "indication": "H. pylori infection — as adjunct to antibiotic therapy",
+          "study": "Boyanova et al. (J Med Microbiol, 2003) — 63% of H. pylori isolates were susceptible to aqueous propolis extract. Active at concentrations achievable with clinical use."
+        },
+        {
+          "name": "Green Tea / EGCG",
+          "latin": "Camellia sinensis — epigallocatechin-3-gallate",
+          "phase": 1,
+          "compounds": "Epigallocatechin-3-gallate (EGCG) — the main polyphenol in green tea. Highest concentration in unfermented green tea and matcha.",
+          "mechanism": "EGCG disrupts H. pylori cell wall structure. Blocks bacterial adhesion to gastric epithelium. Strong anti-inflammatory properties (NF-κB inhibition). Potentially potentiates antibiotic effects in combination.",
+          "indication": "H. pylori infection, gastritis, prevention of recurrence",
+          "study": "Yee & Koo (J Ethnopharmacol, 2000) — EGCG demonstrated inhibitory activity against H. pylori in vitro and reduced adhesion to epithelial cells."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "section-header",
+      "num": "01b",
+      "badge": "NATURAL SUPPORT",
+      "title": "Fifth Agent: Cranberry",
+      "subtitle": "Anti-adhesion mechanism — distinct from and complementary to antibacterial action."
+    },
+    {
+      "id": 8,
+      "type": "plants",
+      "step": "NATURAL AGENTS · ANTI-ADHESION DEFENSE",
+      "subtitle": "Cranberry: preventing colonization by blocking adhesins",
+      "plants": [
+        {
+          "name": "Cranberry",
+          "latin": "Vaccinium macrocarpon",
+          "phase": 1,
+          "compounds": "Type A proanthocyanidins (PAC) — unique condensed tannins. Anthocyanins, flavonols, organic acids. KEY: Type A PAC (not type B, as in blueberries and grape seed extract).",
+          "mechanism": "Type A PAC block H. pylori adhesion to glycoprotein receptors on gastric epithelium. Does not kill the bacterium — prevents it from attaching. Anti-adhesion mechanism independent of antibiotics.",
+          "indication": "H. pylori — prevention of colonization, adjunct to eradication therapy",
+          "study": "Zhang et al. (Helicobacter, 2005) — cranberry juice reduced H. pylori colonization in children. Double-blind RCT, 189 children, 3 weeks."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "section-header",
+      "num": "02",
+      "badge": "HONEST SCIENCE",
+      "title": "Key Research",
+      "subtitle": "The specific publications forming the evidence base — what they prove and where their limitations lie."
+    },
+    {
+      "id": 10,
+      "type": "studies",
+      "title": "SCIENTIFIC BASIS",
+      "subtitle": "Research supporting the inclusion of natural agents",
+      "studies": [
+        {
+          "journal": "NEJM, 1998",
+          "finding": "Mastic kills H. pylori in vivo",
+          "desc": "Huwez et al. — landmark publication. 99 mg mastic/day, 2 weeks. Antibacterial activity demonstrated in vivo. Small sample — pilot study."
+        },
+        {
+          "journal": "Cancer Prev Res, 2009",
+          "finding": "Broccoli sprouts reduce H. pylori colonization",
+          "desc": "Yanaka et al. — double-blind RCT. 100 g broccoli sprouts/day, 8 weeks. Significant reduction in colonization and gastric inflammation markers."
+        },
+        {
+          "journal": "J Med Microbiol, 2003",
+          "finding": "Propolis active against H. pylori",
+          "desc": "Boyanova et al. — 63% of clinical H. pylori isolates susceptible to aqueous propolis extract. Including strains resistant to metronidazole."
+        },
+        {
+          "journal": "J Ethnopharmacol, 2000",
+          "finding": "EGCG blocks H. pylori adhesion",
+          "desc": "Yee & Koo — EGCG in vitro: H. pylori inhibition and blocked attachment to epithelial cells. Clinical significance requires confirmation in RCTs."
+        },
+        {
+          "journal": "Helicobacter, 2005",
+          "finding": "Cranberry juice reduces colonization in children",
+          "desc": "Zhang et al. — double-blind RCT, 189 children. Cranberry juice for 3 weeks → significant reduction in H. pylori (UBT). Anti-adhesion mechanism, not antibacterial."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "section-header",
+      "num": "03",
+      "badge": "HONEST ASSESSMENT",
+      "title": "Evidence Quality",
+      "subtitle": "What is clinically confirmed — and where data are still limited or mainly in vitro."
+    },
+    {
+      "id": 12,
+      "type": "evidence",
+      "title": "EVIDENCE BASE",
+      "subtitle": "Confirmed vs requiring further research",
+      "strong": [
+        "Mastic: antibacterial activity against H. pylori — confirmed in vitro and in pilot clinical study (NEJM 1998)",
+        "Sulforaphane (broccoli sprouts): reduction of colonization — RCT (Yanaka 2009, Cancer Prev Res)",
+        "Cranberry: anti-adhesion effect via type A PAC — RCT in children (Zhang 2005, Helicobacter)",
+        "Propolis: 63% of clinical H. pylori isolates sensitive, including metronidazole-resistant strains (Boyanova 2003)"
+      ],
+      "limited": [
+        "No natural agent replaces eradication therapy — PPI + 2 antibiotics remains the gold standard",
+        "EGCG: in vitro and in vivo adhesion data — no large RCTs available",
+        "Mastic: complete H. pylori eradication as monotherapy — not supported; use as adjunct only",
+        "Studies are predominantly small; large multicenter RCTs are needed for confirmation"
+      ],
+      "position": "H. pylori-positive gastritis requires eradication therapy. Natural agents are adjuncts to improve efficacy, protect the mucosa, and support the microbiome."
+    },
+    {
+      "id": 13,
+      "type": "logic-table",
+      "title": "MECHANISM → PLANT → EFFECT",
+      "subtitle": "The logic of selection: each agent targets a separate link in H. pylori pathogenesis",
+      "intro": "H. pylori uses multiple survival strategies. Natural agents attack different links — making combination potentially more effective than monotherapy.",
+      "rows": [
+        { "problem": "H. pylori survives thanks to urease (acid protection)", "plant": "Mastic Gum", "result": "Bactericidal action + urease activity inhibition" },
+        { "problem": "Bacterium attaches to glycoproteins on gastric epithelium", "plant": "Cranberry (type A PAC)", "result": "Anti-adhesion protection → blocks attachment" },
+        { "problem": "H. pylori colonizes the gastric mucus layer", "plant": "Sulforaphane (broccoli sprouts)", "result": "Reduces colonization + Nrf2 → antioxidant effect" },
+        { "problem": "Antibiotic resistance (especially to metronidazole)", "plant": "Propolis", "result": "Active against metronidazole-resistant strains" },
+        { "problem": "Adhesion and inflammation in the gastric mucosa", "plant": "Green tea (EGCG)", "result": "Blocks adhesion + NF-κB inhibition → ↓ inflammation" }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "section-header",
+      "num": "04",
+      "badge": "PRACTICAL STEPS",
+      "title": "What to Do When H. pylori is Detected",
+      "subtitle": "Step-by-step plan: from a positive test to confirmed eradication."
+    },
+    {
+      "id": 15,
+      "type": "mechanism",
+      "step": "ACTION PLAN · STEP BY STEP",
+      "title": "From a positive test to confirmed eradication",
+      "intro": "H. pylori is not an infection where 'natural remedies' can be used instead of antibiotics. Eradication therapy is the gold standard and reduces the risk of gastric cancer. Natural agents are adjuncts, not substitutes.",
+      "blocks": [
+        { "label": "1. Confirm the diagnosis", "desc": "Urea breath test (UBT) or H. pylori stool antigen — for primary diagnosis. Endoscopy with biopsy — as indicated (gastritis, ulcer, atrophy)." },
+        { "label": "2. Eradication therapy (10–14 days)", "desc": "Standard: PPI + clarithromycin + amoxicillin (triple therapy). For clarithromycin resistance — bismuth quadruple therapy or metronidazole-based regimen." },
+        { "label": "3. Natural agents as adjuncts", "desc": "Mastic, sulforaphane, cranberry — can be added alongside or after eradication. Propolis — discuss with your doctor. EGCG (green tea) — limit during antibiotic therapy (may affect absorption)." },
+        { "label": "4. Confirm eradication 4–6 weeks later", "desc": "Mandatory breath test or stool antigen 4–6 weeks after completing therapy. Without confirmed eradication — treatment is considered incomplete." }
+      ],
+      "insight": "Antibiotics during eradication → microbiome disruption. After the course — probiotic support (lactobacilli) is recommended for recovery. Avoid alcohol during treatment."
+    },
+    {
+      "id": 16,
+      "type": "disclaimer",
+      "title": "IMPORTANT BEFORE STARTING",
+      "subtitle": "This material is a scientific review, not medical advice",
+      "items": [
+        "This material is for educational purposes only and does not replace a consultation with a qualified physician.",
+        "When H. pylori is detected — eradication therapy is mandatory. Natural agents do not replace antibiotics.",
+        "The eradication regimen is prescribed by a gastroenterologist taking into account local bacterial resistance patterns.",
+        "Confirmation of eradication (breath test or stool antigen) is mandatory 4–6 weeks after treatment.",
+        "Before using any supplement — consult a physician, especially when taking antibiotics.",
+        "© ProstoNature — Evidence-Based Phytotherapy · prostonature.store"
+      ]
+    }
+  ]
+}

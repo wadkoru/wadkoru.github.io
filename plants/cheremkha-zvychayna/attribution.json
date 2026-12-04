@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Bryggerhuset_i_Holmstadengen_ved_heggen.jpg/1280px-Bryggerhuset_i_Holmstadengen_ved_heggen.jpg",
+    "author": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryggerhuset_i_Holmstadengen_ved_heggen.jpg",
+    "width": 4000,
+    "height": 6000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Hegg_ved_Lenaelva.jpg/1280px-Hegg_ved_Lenaelva.jpg",
+    "author": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hegg_ved_Lenaelva.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Kveten_pp_prameniste_pohorskeho_potoka_09.jpg/1280px-Kveten_pp_prameniste_pohorskeho_potoka_09.jpg",
+    "author": "Atriplexmedia",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kveten_pp_prameniste_pohorskeho_potoka_09.jpg",
+    "width": 5194,
+    "height": 3457,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Npr_tisy_12.jpg/1280px-Npr_tisy_12.jpg",
+    "author": "Atriplexmedia",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Npr_tisy_12.jpg",
+    "width": 3457,
+    "height": 5194,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Houses_in_winter_at_S%C3%A5gv%C3%A4gen.jpg/1280px-Houses_in_winter_at_S%C3%A5gv%C3%A4gen.jpg",
+    "author": "W.carter",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Houses_in_winter_at_S%C3%A5gv%C3%A4gen.jpg",
+    "width": 3037,
+    "height": 4558,
+    "file": "photo-5.webp"
+  }
+]

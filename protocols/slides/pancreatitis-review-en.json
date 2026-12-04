@@ -1,0 +1,251 @@
+{
+  "slug": "pancreatitis-review",
+  "lang": "en",
+  "title": "Pancreatitis: Natural Agents Review",
+  "totalSlides": 16,
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "eyebrow": "EVIDENCE-BASED PHYTOTHERAPY · GASTROENTEROLOGY",
+      "title": "Chronic Pancreatitis",
+      "subtitle": "Natural agents as adjuncts in chronic pancreatic inflammation. Scientific review: what research shows about herbal components.",
+      "tags": ["4 natural agents", "Pancreas", "Antioxidants", "Evidence base"]
+    },
+    {
+      "id": 2,
+      "type": "toc",
+      "title": "OVERVIEW STRUCTURE",
+      "subtitle": "What you will find in this document",
+      "sections": [
+        { "num": "01", "title": "What is Chronic Pancreatitis", "desc": "Mechanism, causes, complications — why this is a serious condition" },
+        { "num": "02", "title": "Natural Agents", "desc": "Curcumin, silymarin, omega-3, gymnema — mechanism and research" },
+        { "num": "03", "title": "Key Research", "desc": "Specific citations: Hewlings 2017, Saller 2001, Wang 2008" },
+        { "num": "04", "title": "Evidence Quality", "desc": "Where reliable data exist — and where they are still limited" },
+        { "num": "05", "title": "What to Do", "desc": "Step-by-step plan: diet, lifestyle, natural support" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "overview",
+      "title": "CHRONIC PANCREATITIS",
+      "subtitle": "Progressive pancreatic inflammation — fibrosis replacing parenchyma",
+      "intro": "Chronic pancreatitis is a progressive inflammatory disease with irreversible pancreatic tissue damage: fibrosis replaces functioning parenchyma. The result — exocrine insufficiency (impaired digestion) and endocrine insufficiency (type 3c diabetes mellitus). Prevalence: 50–70 per 100,000 population.",
+      "columns": [
+        { "title": "Main causes", "label": "Alcohol and genetics — the top two", "desc": "Alcohol (60–70%): toxic effect on acinar cells. Genetic mutations (PRSS1, SPINK1, CFTR) — 10–15%. Obstructive (strictures, stones). Autoimmune pancreatitis — rare but important form." },
+        { "title": "Oxidative stress", "label": "Key pathogenetic mechanism", "desc": "Acinar cells are particularly vulnerable to oxidative damage — low intrinsic antioxidant capacity. Free radicals → inflammation → necrosis → fibrosis. Antioxidant therapy therefore has a logical rationale." },
+        { "title": "Complications", "label": "Why early intervention matters", "desc": "Exocrine insufficiency → fat malabsorption → steatorrhea, deficiencies of fat-soluble vitamins (A, D, E, K). Endocrine insufficiency → type 3c DM. Chronic pain. Risk of pancreatic adenocarcinoma." }
+      ],
+      "chain": ["Trigger (alcohol/genetics/obstruction)", "→ Acinar cell damage", "→ Oxidative stress + inflammation", "→ Parenchymal fibrosis", "→ Exocrine + endocrine insufficiency"]
+    },
+    {
+      "id": 4,
+      "type": "section-header",
+      "num": "01",
+      "badge": "NATURAL SUPPORT",
+      "title": "Natural Agents in Chronic Pancreatitis",
+      "subtitle": "Four components with scientific data — a shared theme: antioxidant and anti-inflammatory protection."
+    },
+    {
+      "id": 5,
+      "type": "plants",
+      "step": "NATURAL AGENTS · ANTIOXIDANT PROTECTION",
+      "subtitle": "Curcumin and silymarin — the two most studied antioxidants in pancreatitis",
+      "plants": [
+        {
+          "name": "Curcumin (liposomal form)",
+          "latin": "Curcuma longa — curcumin",
+          "phase": 1,
+          "compounds": "Curcumin, demethoxycurcumin, bisdemethoxycurcumin. CRITICAL: standard curcumin has <1% bioavailability. A liposomal, phospholipid (Meriva), or piperine-enhanced form is required for real clinical effect.",
+          "mechanism": "Potent NF-κB inhibitor (the master regulator of the inflammatory cascade). Reduces IL-1β, IL-6, TNF-α. Protects acinar cells from oxidative damage. Antifibrotic action through blockade of the TGF-β signaling pathway.",
+          "indication": "Chronic pancreatitis, inflammatory GI conditions, prevention of flares",
+          "study": "Hewlings & Kalman (Foods, 2017) — systematic review: curcumin effectively reduces inflammatory markers. Yadav et al. (Gut, 2011) — curcumin reduced pancreatic fibrosis in models."
+        },
+        {
+          "name": "Silymarin (Milk Thistle)",
+          "latin": "Silybum marianum — silymarin",
+          "phase": 1,
+          "compounds": "Flavonolignans: silybin (main active component), silychristin, silydianin. Standardized extract (70–80% silymarin).",
+          "mechanism": "Hepatoprotective and pancreatoprotective effect through antioxidant action (free radical scavenging, ↑ glutathione). Anti-inflammatory: NF-κB and leukotriene blockade. Cell membrane stabilization. Antifibrotic effect.",
+          "indication": "Chronic pancreatitis, liver disease, cholestatic conditions",
+          "study": "Saller et al. (Drugs, 2001) — systematic review of 30 clinical studies. Hepatoprotective and anti-inflammatory effect confirmed. Excellent long-term safety profile."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "plants",
+      "step": "NATURAL AGENTS · ANTI-INFLAMMATORY SUPPORT",
+      "subtitle": "Omega-3 and gymnema — anti-inflammatory and metabolic protection",
+      "plants": [
+        {
+          "name": "Omega-3 Fatty Acids",
+          "latin": "EPA (eicosapentaenoic) + DHA (docosahexaenoic)",
+          "phase": 1,
+          "compounds": "EPA (eicosapentaenoic acid) and DHA (docosahexaenoic acid). Sources: fish oil, krill oil, algal DHA (for vegetarians). Forms with best bioavailability: triacylglycerol or liposomal.",
+          "mechanism": "EPA competitively displaces arachidonic acid → ↓ synthesis of pro-inflammatory eicosanoids (PGE2, LTB4). Resolvins and protectins (EPA/DHA derivatives) — active resolution of inflammation. Reduction of triglycerides (important since hypertriglyceridemia causes acute pancreatitis).",
+          "indication": "Chronic pancreatitis, hypertriglyceridemia, general anti-inflammatory nutrition",
+          "study": "Wang et al. (Pancreas, 2008) — omega-3 reduced levels of inflammatory markers and triglycerides in chronic pancreatitis. Adjunct to standard treatment."
+        },
+        {
+          "name": "Gymnema",
+          "latin": "Gymnema sylvestre",
+          "phase": 1,
+          "compounds": "Gymnemic acids (gymnemasaponins I–VII), gymnamin. Acts primarily at the level of pancreatic β-cells and taste receptors (blocking sweet taste perception).",
+          "mechanism": "Stimulates regeneration and function of pancreatic β-cells. Increases insulin secretion. Reduces intestinal glucose absorption. May reduce the need for hypoglycemic medications in type 3c DM.",
+          "indication": "Type 3c DM (pancreatogenic) — supporting β-cell function, adjunct to glucose-lowering therapy",
+          "study": "Persaud et al. (J Endocrinol, 1999) — gymnema stimulates insulin secretion by β-cells. Shanmugasundaram et al. (J Ethnopharmacol, 1990) — HbA1c reduction in type 2 DM RCT."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "section-header",
+      "num": "02",
+      "badge": "HONEST SCIENCE",
+      "title": "Key Research",
+      "subtitle": "Publications forming the evidence base — specific citations and what they actually prove."
+    },
+    {
+      "id": 8,
+      "type": "studies",
+      "title": "SCIENTIFIC BASIS",
+      "subtitle": "Research supporting natural support in pancreatitis",
+      "studies": [
+        {
+          "journal": "Foods, 2017",
+          "finding": "Curcumin reduces inflammatory markers",
+          "desc": "Hewlings & Kalman — systematic review: curcumin significantly reduces CRP, IL-6, TNF-α. Key condition for efficacy — an adequate bioavailable form (liposomal or with piperine)."
+        },
+        {
+          "journal": "Gut, 2011",
+          "finding": "Curcumin reduces pancreatic fibrosis",
+          "desc": "Yadav et al. — study in chronic pancreatitis models. Curcumin inhibited pancreatic stellate cell activation and fibrogenesis through TGF-β pathway blockade."
+        },
+        {
+          "journal": "Drugs, 2001",
+          "finding": "Silymarin: safety and efficacy",
+          "desc": "Saller et al. — systematic review of 30 clinical studies. Hepatoprotective and anti-inflammatory effect confirmed. Excellent safety profile with long-term use."
+        },
+        {
+          "journal": "Pancreas, 2008",
+          "finding": "Omega-3 in chronic pancreatitis",
+          "desc": "Wang et al. — omega-3 as adjunct to standard treatment: reduced pro-inflammatory cytokines and triglycerides. Improved patient quality of life."
+        },
+        {
+          "journal": "J Endocrinol, 1999",
+          "finding": "Gymnema stimulates β-cells",
+          "desc": "Persaud et al. — gymnemic acids directly stimulate insulin secretion from isolated pancreatic β-cells. Relevant for pancreatogenic diabetes (type 3c DM)."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "section-header",
+      "num": "03",
+      "badge": "HONEST ASSESSMENT",
+      "title": "Evidence Quality",
+      "subtitle": "Where reliable clinical data exist — and where they are still limited or mainly from models."
+    },
+    {
+      "id": 10,
+      "type": "evidence",
+      "title": "EVIDENCE BASE",
+      "subtitle": "Confirmed vs requiring further research",
+      "strong": [
+        "Curcumin: potent NF-κB inhibitor — systematic review confirms reduction of inflammatory markers (Hewlings 2017)",
+        "Silymarin: pancreato- and hepatoprotective effect — systematic review of 30 studies (Saller 2001)",
+        "Omega-3: reduction of triglycerides and pro-inflammatory cytokines in chronic pancreatitis (Wang 2008)",
+        "Gymnema: direct β-cell stimulation — relevant in pancreatogenic DM (Persaud 1999)"
+      ],
+      "limited": [
+        "No natural agent stops fibrosis progression in established chronic pancreatitis",
+        "Curcumin: low bioavailability of standard form — liposomal or piperine-enhanced form required",
+        "Large direct RCTs of natural agents specifically in chronic pancreatitis are limited",
+        "Gymnema does not replace insulin or oral hypoglycemic agents in severe type 3c DM"
+      ],
+      "position": "Chronic pancreatitis requires comprehensive treatment: removing the cause (alcohol), diet, pancreatic enzyme replacement therapy (PERT). Natural agents are adjuncts to reduce inflammatory burden."
+    },
+    {
+      "id": 11,
+      "type": "logic-table",
+      "title": "PATHOGENESIS → PLANT → EFFECT",
+      "subtitle": "The logic of selection: each agent addresses a specific link in pancreatitis pathogenesis",
+      "intro": "Chronic pancreatitis is fibrosis driven by unrelenting inflammation and oxidative stress. Natural agents attack different links in this cycle.",
+      "rows": [
+        { "problem": "NF-κB activated → continuous inflammatory cascade", "plant": "Liposomal Curcumin", "result": "NF-κB + TGF-β blockade → ↓ inflammation and fibrosis" },
+        { "problem": "Free radicals → oxidative damage to acinar cells", "plant": "Silymarin", "result": "Free radical scavenging + ↑ glutathione → cellular protection" },
+        { "problem": "Pro-inflammatory eicosanoids from arachidonate → chronic inflammation", "plant": "Omega-3 (EPA/DHA)", "result": "Competitive displacement of arachidonate → ↓ PGE2, LTB4 → ↓ inflammation" },
+        { "problem": "Type 3c DM: β-cell insufficiency after fibrosis", "plant": "Gymnema", "result": "β-cell stimulation → ↑ insulin secretion; reduced glucose absorption" }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "section-header",
+      "num": "04",
+      "badge": "PRACTICAL STEPS",
+      "title": "What to Do with Chronic Pancreatitis",
+      "subtitle": "Step-by-step plan: removing triggers, diet, medical treatment, natural support."
+    },
+    {
+      "id": 13,
+      "type": "mechanism",
+      "step": "ACTION PLAN · STEP BY STEP",
+      "title": "From diagnosis to stabilization",
+      "intro": "Chronic pancreatitis is an irreversible disease. The goal: stop progression, control pain, compensate for exocrine and endocrine insufficiency.",
+      "blocks": [
+        { "label": "1. Removing triggers — critically important", "desc": "Alcohol: complete and unconditional cessation. Smoking: independent factor in progression. Medications that damage the pancreas — review the regimen with your doctor." },
+        { "label": "2. Low-fat diet", "desc": "6 small meals per day. Fat — no more than 40–60 g/day (less in severe steatorrhea). Alcohol, fried foods, fatty foods — strictly forbidden. Pancreatic enzyme replacement therapy (PERT) for exocrine insufficiency." },
+        { "label": "3. Pancreatic enzyme replacement therapy (PERT)", "desc": "Pancreatin — with each main meal when exocrine insufficiency is verified. Dose is adjusted by the doctor. Without PERT — malabsorption, deficiencies, weight loss." },
+        { "label": "4. Natural support alongside treatment", "desc": "Curcumin (liposomal) + silymarin — antioxidant and anti-inflammatory support. Omega-3 — anti-inflammatory nutrition. Gymnema — only for type 3c DM, after consulting an endocrinologist." }
+      ],
+      "insight": "Chronic pain in pancreatitis is a separate issue. With NSAIDs — ulcer risk (gastroprotection needed). Celiac plexus block — effective for refractory pain. Discuss with your gastroenterologist."
+    },
+    {
+      "id": 14,
+      "type": "mechanism",
+      "step": "DIET & LIFESTYLE",
+      "title": "Nutrition and lifestyle management in pancreatitis",
+      "intro": "In chronic pancreatitis, diet and lifestyle are as important — or more important — than medication. These recommendations are supported by clinical observations and Cochrane reviews.",
+      "blocks": [
+        { "label": "Zero tolerance for alcohol", "desc": "Even minimal amounts of alcohol in chronic pancreatitis accelerate fibrosis and increase the risk of painful flares. There is no safe dose." },
+        { "label": "Small low-fat meals", "desc": "6 meals of 200–300 ml each. Fats — no more than 40–60 g per day. Medium-chain triglycerides (MCT oil) are better absorbed in steatorrhea." },
+        { "label": "Prevention of nutritional deficiencies", "desc": "Fat-soluble vitamins A, D, E, K — often deficient in exocrine insufficiency. Check levels, supplement if needed. B12, iron, zinc — also monitor." },
+        { "label": "Pain and stress management", "desc": "Chronic stress worsens pancreatitis through neurohormonal mechanisms. Moderate physical activity — anti-inflammatory effect and improved glucose tolerance." }
+      ],
+      "insight": "Smoking increases the risk of chronic pancreatitis progression and pancreatic cancer independently of alcohol. Quitting smoking is the second most important lifestyle change after stopping alcohol."
+    },
+    {
+      "id": 15,
+      "type": "evidence",
+      "title": "SUMMARY",
+      "subtitle": "What actually changes the course of chronic pancreatitis",
+      "strong": [
+        "Complete alcohol cessation — the most important intervention that slows progression",
+        "Pancreatic enzyme replacement therapy (PERT) for exocrine insufficiency — standard of care",
+        "Quitting smoking — reduces the risk of complications and pancreatic cancer",
+        "Low-fat diet + small frequent meals — symptom control"
+      ],
+      "limited": [
+        "Natural antioxidants (curcumin, silymarin): reduction of inflammation — confirmed, but stopping fibrosis in humans — not proven",
+        "Omega-3: reduction of triglycerides and inflammatory markers — yes; changing the natural course — requires larger RCTs",
+        "Gymnema: for type 3c DM — promising, but not a substitute for insulin therapy in severe β-cell insufficiency"
+      ],
+      "position": "Chronic pancreatitis is a serious irreversible condition. Natural support reduces inflammatory burden and improves quality of life. But the foundation of treatment is trigger removal and standard medical therapy."
+    },
+    {
+      "id": 16,
+      "type": "disclaimer",
+      "title": "IMPORTANT BEFORE STARTING",
+      "subtitle": "This material is a scientific review, not medical advice",
+      "items": [
+        "This material is for educational purposes only and does not replace a consultation with a qualified physician.",
+        "Chronic pancreatitis requires mandatory treatment by a gastroenterologist or pancreatologist.",
+        "Pancreatic enzyme replacement therapy (PERT) for exocrine insufficiency is prescribed by a doctor — self-prescription is not appropriate.",
+        "Type 3c DM requires co-management with an endocrinologist — do not adjust glucose-lowering therapy independently.",
+        "Before using any supplement, especially when taking medications — consult your doctor.",
+        "© ProstoNature — Evidence-Based Phytotherapy · prostonature.store"
+      ]
+    }
+  ]
+}

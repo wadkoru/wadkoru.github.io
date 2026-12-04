@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/2015_Wustrow_05.jpg/1280px-2015_Wustrow_05.jpg",
+    "author": "Derzno",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Wustrow_05.jpg",
+    "width": 5184,
+    "height": 3456,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2018-08-30_%C3%85land_by_Olaf_Kosinsky_7829.jpg/1280px-2018-08-30_%C3%85land_by_Olaf_Kosinsky_7829.jpg",
+    "author": "Olaf Kosinsky",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-08-30_%C3%85land_by_Olaf_Kosinsky_7829.jpg",
+    "width": 5184,
+    "height": 3456,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/20250412_Hippophae_rhamnoides_02.jpg/1280px-20250412_Hippophae_rhamnoides_02.jpg",
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250412_Hippophae_rhamnoides_02.jpg",
+    "width": 3435,
+    "height": 5145,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/20250412_Hippophae_rhamnoides_01.jpg/1280px-20250412_Hippophae_rhamnoides_01.jpg",
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20250412_Hippophae_rhamnoides_01.jpg",
+    "width": 4731,
+    "height": 3158,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Hippophae_rhamnoides02.jpg/1280px-Hippophae_rhamnoides02.jpg",
+    "author": "Meneerke bloem",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippophae_rhamnoides02.jpg",
+    "width": 4288,
+    "height": 3216,
+    "file": "photo-5.webp"
+  }
+]

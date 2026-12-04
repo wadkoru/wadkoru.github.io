@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Lesser_flamingo_feather_on_a_spirulina_mat_in_Lake_Chitu.jpg/1280px-Lesser_flamingo_feather_on_a_spirulina_mat_in_Lake_Chitu.jpg",
+    "author": "Renaud d'Avout d'Auerstaedt",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lesser_flamingo_feather_on_a_spirulina_mat_in_Lake_Chitu.jpg",
+    "width": 5472,
+    "height": 3648,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Arthrospira_platensis_-_Jardin_d%27%C3%89den.JPG/1280px-Arthrospira_platensis_-_Jardin_d%27%C3%89den.JPG",
+    "author": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture.",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthrospira_platensis_-_Jardin_d%27%C3%89den.JPG",
+    "width": 2304,
+    "height": 3072,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Arthrospira_platensis.jpg/1280px-Arthrospira_platensis.jpg",
+    "author": "MaCameron",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthrospira_platensis.jpg",
+    "width": 1920,
+    "height": 1080,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/PDB_1wc0_EBI.jpg",
+    "author": "Jawahar Swaminathan and MSD staff at the European Bioinformatics Institute",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:PDB_1wc0_EBI.jpg",
+    "width": 800,
+    "height": 600,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/PDB_1wc3_EBI.jpg",
+    "author": "Jawahar Swaminathan and MSD staff at the European Bioinformatics Institute",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:PDB_1wc3_EBI.jpg",
+    "width": 800,
+    "height": 600,
+    "file": "photo-5.webp"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/2020_Warszawa_Mi%C5%82a%2C_1.jpg/1280px-2020_Warszawa_Mi%C5%82a%2C_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Cybularny",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Warszawa_Mi%C5%82a,_1.jpg",
+    "width": 5328,
+    "height": 4000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Bad_Radkersburg-Murauen_7370.JPG/1280px-Bad_Radkersburg-Murauen_7370.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Karl Gruber",
+    "license": "CC BY-SA 3.0 at",
+    "source": "https://commons.wikimedia.org/wiki/File:Bad_Radkersburg-Murauen_7370.JPG",
+    "width": 3456,
+    "height": 5184,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/BOULES_DE_GUI_-_Flickr_-_marsupilami92.jpg/1280px-BOULES_DE_GUI_-_Flickr_-_marsupilami92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "patrick janicek from Courbevoie, France",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BOULES_DE_GUI_-_Flickr_-_marsupilami92.jpg",
+    "width": 4160,
+    "height": 3120,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Claix_mars2020_abc3_Viscum_album.jpg/1280px-Claix_mars2020_abc3_Viscum_album.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Patafisik",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Claix_mars2020_abc3_Viscum_album.jpg",
+    "width": 4160,
+    "height": 3120,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Baum_mit_Mistel_suedlBuergel-Hohendorf2025-11.jpg/1280px-Baum_mit_Mistel_suedlBuergel-Hohendorf2025-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Sipalius",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baum_mit_Mistel_suedlBuergel-Hohendorf2025-11.jpg",
+    "width": 3072,
+    "height": 4080,
+    "file": "photo-5.webp"
+  }
+]

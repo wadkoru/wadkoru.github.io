@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Blankenburg%2C_Kloster_Michaelstein%2C_der_Klostergarten%2C_Balsamkraut%2C_Bild_1.jpg/1280px-Blankenburg%2C_Kloster_Michaelstein%2C_der_Klostergarten%2C_Balsamkraut%2C_Bild_1.jpg",
+    "author": "Dguendel",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blankenburg,_Kloster_Michaelstein,_der_Klostergarten,_Balsamkraut,_Bild_1.jpg",
+    "width": 3456,
+    "height": 5184,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Blankenburg%2C_Kloster_Michaelstein%2C_der_Klostergarten%2C_Balsamkraut%2C_Bild_2.jpg/1280px-Blankenburg%2C_Kloster_Michaelstein%2C_der_Klostergarten%2C_Balsamkraut%2C_Bild_2.jpg",
+    "author": "Dguendel",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blankenburg,_Kloster_Michaelstein,_der_Klostergarten,_Balsamkraut,_Bild_2.jpg",
+    "width": 3456,
+    "height": 5184,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Balsamkraut.jpg/1280px-Balsamkraut.jpg",
+    "author": "Schubbay",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Balsamkraut.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Frauenminze_RoscheiderhofH1a.jpg/1280px-Frauenminze_RoscheiderhofH1a.jpg",
+    "author": "Helge Klaus Rieder",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frauenminze_RoscheiderhofH1a.jpg",
+    "width": 4592,
+    "height": 3448,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Shahesp%C3%A6rgh%C3%A6m_001.jpg/1280px-Shahesp%C3%A6rgh%C3%A6m_001.jpg",
+    "author": "باغبان at Persian Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shahesp%C3%A6rgh%C3%A6m_001.jpg",
+    "width": 4272,
+    "height": 2848,
+    "file": "photo-5.webp"
+  }
+]

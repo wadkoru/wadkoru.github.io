@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/RU_Krasnoyarsk_Stolby_Nature_Sanctuary_0008.jpg/1280px-RU_Krasnoyarsk_Stolby_Nature_Sanctuary_0008.jpg",
+    "author": "Alexander Klink",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RU_Krasnoyarsk_Stolby_Nature_Sanctuary_0008.jpg",
+    "width": 4024,
+    "height": 6022,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Krasnoyarsk_Pillars%2C_Russia.jpg/1280px-Krasnoyarsk_Pillars%2C_Russia.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Krasnoyarsk_Pillars,_Russia.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Vuyayany_river.jpg/1280px-Vuyayany_river.jpg",
+    "author": "Tatiana Bulyonkova",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vuyayany_river.jpg",
+    "width": 3456,
+    "height": 5184,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Hiking_to_Malinovaya_%2821034647809%29.jpg/1280px-Hiking_to_Malinovaya_%2821034647809%29.jpg",
+    "author": "Aleksandr Zykov from Russia",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hiking_to_Malinovaya_(21034647809).jpg",
+    "width": 4288,
+    "height": 2848,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Hiking_to_Malinovaya_%2821195479916%29.jpg/1280px-Hiking_to_Malinovaya_%2821195479916%29.jpg",
+    "author": "Aleksandr Zykov from Russia",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hiking_to_Malinovaya_(21195479916).jpg",
+    "width": 4288,
+    "height": 2848,
+    "file": "photo-5.webp"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Basket_with_vegetables_2017_G1.jpg/1280px-Basket_with_vegetables_2017_G1.jpg",
+    "author": "George Chernilevsky",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Basket_with_vegetables_2017_G1.jpg",
+    "width": 4800,
+    "height": 3900,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Au_march%C3%A9_-_portions_de_potirons.JPG/1280px-Au_march%C3%A9_-_portions_de_potirons.JPG",
+    "author": "Dinkum",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Au_march%C3%A9_-_portions_de_potirons.JPG",
+    "width": 4320,
+    "height": 3240,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/20210620_Hortus_botanicus_Leiden_-_Cucurbita_pepo.jpg/1280px-20210620_Hortus_botanicus_Leiden_-_Cucurbita_pepo.jpg",
+    "author": "Rudolphous",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20210620_Hortus_botanicus_Leiden_-_Cucurbita_pepo.jpg",
+    "width": 4032,
+    "height": 3024,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/20210731_Hortus_botanicus_Leiden_-_Cucurbita_pepo.jpg/1280px-20210731_Hortus_botanicus_Leiden_-_Cucurbita_pepo.jpg",
+    "author": "Rudolphous",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20210731_Hortus_botanicus_Leiden_-_Cucurbita_pepo.jpg",
+    "width": 4032,
+    "height": 3024,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Arroz_blanco_con_picadillo_de_carne%2C_tomate_y_cebolla%2C_acompa%C3%B1ado_de_rodajas_de_calabaza_hervida.jpg/1280px-Arroz_blanco_con_picadillo_de_carne%2C_tomate_y_cebolla%2C_acompa%C3%B1ado_de_rodajas_de_calabaza_hervida.jpg",
+    "author": "Horacio Cambeiro",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arroz_blanco_con_picadillo_de_carne,_tomate_y_cebolla,_acompa%C3%B1ado_de_rodajas_de_calabaza_hervida.jpg",
+    "width": 4000,
+    "height": 3000,
+    "file": "photo-5.webp"
+  }
+]

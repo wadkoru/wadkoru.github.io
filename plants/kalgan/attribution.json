@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Abdun_ibn_Butlan.jpg/1280px-Abdun_ibn_Butlan.jpg",
+    "author": "Abdun ibn Budlan",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Abdun_ibn_Butlan.jpg",
+    "width": 3497,
+    "height": 4638,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lesser_galangal_Kencur_Luc_Viatour.jpg/1280px-Lesser_galangal_Kencur_Luc_Viatour.jpg",
+    "author": "Luc Viatour",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lesser_galangal_Kencur_Luc_Viatour.jpg",
+    "width": 4304,
+    "height": 2860,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%D8%AE%D8%B0%D9%86%D8%AC%D8%A7%D9%84_%D9%88%D8%B3%D9%84%D9%88.jpg/1280px-%D8%AE%D8%B0%D9%86%D8%AC%D8%A7%D9%84_%D9%88%D8%B3%D9%84%D9%88.jpg",
+    "author": "إيان",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B0%D9%86%D8%AC%D8%A7%D9%84_%D9%88%D8%B3%D9%84%D9%88.jpg",
+    "width": 3024,
+    "height": 3024,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Dried_galangal.jpg/1280px-Dried_galangal.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dried_galangal.jpg",
+    "width": 3000,
+    "height": 3000,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Thai-Ingwer.JPG/1280px-Thai-Ingwer.JPG",
+    "author": "Thomaswanhoff",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thai-Ingwer.JPG",
+    "width": 3072,
+    "height": 2048,
+    "file": "photo-5.webp"
+  }
+]

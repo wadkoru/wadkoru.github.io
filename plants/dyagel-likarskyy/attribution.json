@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Angelica_archangelica_06.2025_%282%29.jpg/1280px-Angelica_archangelica_06.2025_%282%29.jpg",
+    "author": "DidierFy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angelica_archangelica_06.2025_(2).jpg",
+    "width": 8192,
+    "height": 6144,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Angelica_archangelica_06.2025_%283%29.jpg/1280px-Angelica_archangelica_06.2025_%283%29.jpg",
+    "author": "DidierFy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angelica_archangelica_06.2025_(3).jpg",
+    "width": 8192,
+    "height": 6144,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Angelica_archangelica_06.2025_%284%29.jpg/1280px-Angelica_archangelica_06.2025_%284%29.jpg",
+    "author": "DidierFy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angelica_archangelica_06.2025_(4).jpg",
+    "width": 6144,
+    "height": 8192,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Angelica_archangelica_06.2025_%281%29.jpg/1280px-Angelica_archangelica_06.2025_%281%29.jpg",
+    "author": "DidierFy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angelica_archangelica_06.2025_(1).jpg",
+    "width": 4979,
+    "height": 6638,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Angelica_archangelica_2017-05-07_9997.jpg/1280px-Angelica_archangelica_2017-05-07_9997.jpg",
+    "author": "Salicyna",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angelica_archangelica_2017-05-07_9997.jpg",
+    "width": 3864,
+    "height": 5152,
+    "file": "photo-5.webp"
+  }
+]

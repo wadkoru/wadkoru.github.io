@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Copaifera_langsdorffii_01.jpg/1280px-Copaifera_langsdorffii_01.jpg",
+    "author": "Jorge EFO Silva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Copaifera_langsdorffii_01.jpg",
+    "width": 3240,
+    "height": 5760,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Copaifera_langsdorffii_02.jpg/1280px-Copaifera_langsdorffii_02.jpg",
+    "author": "Jorge EFO Silva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Copaifera_langsdorffii_02.jpg",
+    "width": 5760,
+    "height": 3240,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Copaifera_langsdorffii_03.jpg/1280px-Copaifera_langsdorffii_03.jpg",
+    "author": "Jorge EFO Silva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Copaifera_langsdorffii_03.jpg",
+    "width": 5760,
+    "height": 3240,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Copaifera_langsdorffii_04.jpg/1280px-Copaifera_langsdorffii_04.jpg",
+    "author": "Jorge EFO Silva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Copaifera_langsdorffii_04.jpg",
+    "width": 3240,
+    "height": 5760,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Copaifera_langsdorffii-Diesel_tree.jpg/1280px-Copaifera_langsdorffii-Diesel_tree.jpg",
+    "author": "Akasmita",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Copaifera_langsdorffii-Diesel_tree.jpg",
+    "width": 3456,
+    "height": 5184,
+    "file": "photo-5.webp"
+  }
+]

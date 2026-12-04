@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Cacaueiro_-_Par%C3%A1_2015.jpg/1280px-Cacaueiro_-_Par%C3%A1_2015.jpg",
+    "author": "Mbonamico",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cacaueiro_-_Par%C3%A1_2015.jpg",
+    "width": 3216,
+    "height": 4288,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Close-Up_of_a_Cocoa_Tree_in_Bloom.jpg/1280px-Close-Up_of_a_Cocoa_Tree_in_Bloom.jpg",
+    "author": "Andikan Efiok Eduok",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Close-Up_of_a_Cocoa_Tree_in_Bloom.jpg",
+    "width": 3120,
+    "height": 4160,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Cacao_tree%2C_April_2023.jpg/1280px-Cacao_tree%2C_April_2023.jpg",
+    "author": "Grace789",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cacao_tree,_April_2023.jpg",
+    "width": 3072,
+    "height": 4080,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Chocolate_artesanal_%281%29.jpg/1280px-Chocolate_artesanal_%281%29.jpg",
+    "author": "Ferfive",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_artesanal_(1).jpg",
+    "width": 4080,
+    "height": 3072,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Chocolate_artesanal_%283%29.jpg/1280px-Chocolate_artesanal_%283%29.jpg",
+    "author": "Ferfive",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_artesanal_(3).jpg",
+    "width": 3072,
+    "height": 4080,
+    "file": "photo-5.webp"
+  }
+]

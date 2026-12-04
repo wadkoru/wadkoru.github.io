@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Indian_Tulsi.jpg/1280px-Indian_Tulsi.jpg",
+    "author": "Anupam291",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Tulsi.jpg",
+    "width": 5472,
+    "height": 3648,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Ocimum_tenuiflorum_L._%2851963723513%29.jpg/1280px-Ocimum_tenuiflorum_L._%2851963723513%29.jpg",
+    "author": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocimum_tenuiflorum_L._(51963723513).jpg",
+    "width": 5472,
+    "height": 3648,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ocimum_tenuiflorum_%285138363709%29.jpg/1280px-Ocimum_tenuiflorum_%285138363709%29.jpg",
+    "author": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocimum_tenuiflorum_(5138363709).jpg",
+    "width": 4000,
+    "height": 3000,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Tulsi-flower.JPG/1280px-Tulsi-flower.JPG",
+    "author": "Vaikoovery",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tulsi-flower.JPG",
+    "width": 3000,
+    "height": 4000,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Tulsi_or_Tulasi_Holy_basil.jpg/1280px-Tulsi_or_Tulasi_Holy_basil.jpg",
+    "author": "Shashidhara halady",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tulsi_or_Tulasi_Holy_basil.jpg",
+    "width": 3648,
+    "height": 2736,
+    "file": "photo-5.webp"
+  }
+]

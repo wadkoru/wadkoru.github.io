@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Inula_racemosa_kz01.jpg/1280px-Inula_racemosa_kz01.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inula_racemosa_kz01.jpg",
+    "width": 3930,
+    "height": 5896,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Inula_racemosa_kz02.jpg/1280px-Inula_racemosa_kz02.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inula_racemosa_kz02.jpg",
+    "width": 3177,
+    "height": 4766,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Inula_racemosa.jpg/1280px-Inula_racemosa.jpg",
+    "author": "Hume Douglas",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inula_racemosa.jpg",
+    "width": 1536,
+    "height": 2048,
+    "file": "photo-3.webp"
+  }
+]

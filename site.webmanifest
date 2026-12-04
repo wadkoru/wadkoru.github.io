@@ -1,0 +1,25 @@
+{
+  "name": "Prosto Nature — Доказова фітотерапія",
+  "short_name": "ProstoNature",
+  "description": "Nature, backed by science. Науково обґрунтовані протоколи фітотерапії.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#0F172A",
+  "background_color": "#FAF5FF",
+  "display": "standalone",
+  "start_url": "/",
+  "lang": "uk-UA",
+  "scope": "/"
+}

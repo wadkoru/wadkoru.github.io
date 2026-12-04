@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Calluna_vulgaris_%28scan%29.jpeg/1280px-Calluna_vulgaris_%28scan%29.jpeg",
+    "author": "Inna Rempel",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calluna_vulgaris_(scan).jpeg",
+    "width": 8088,
+    "height": 12547,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/2025-02_Blonsberg_%2802%29_Heidekraut.jpg/1280px-2025-02_Blonsberg_%2802%29_Heidekraut.jpg",
+    "author": "Ralf Lotys (Sicherlich)",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2025-02_Blonsberg_(02)_Heidekraut.jpg",
+    "width": 5295,
+    "height": 3530,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Calluna_vulgaris_-_Oslo%2C_Norway_2020-08-04_%2802%29.jpg/1280px-Calluna_vulgaris_-_Oslo%2C_Norway_2020-08-04_%2802%29.jpg",
+    "author": "Ryan Hodnett",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calluna_vulgaris_-_Oslo,_Norway_2020-08-04_(02).jpg",
+    "width": 3999,
+    "height": 3999,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Blooming_heather_-_panoramio.jpg/1280px-Blooming_heather_-_panoramio.jpg",
+    "author": "Jens Cederskjold",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blooming_heather_-_panoramio.jpg",
+    "width": 4477,
+    "height": 2905,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Calluna_vulgaris_-_Heather_02.jpg/1280px-Calluna_vulgaris_-_Heather_02.jpg",
+    "author": "Zeynel Cebeci",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calluna_vulgaris_-_Heather_02.jpg",
+    "width": 4250,
+    "height": 2982,
+    "file": "photo-5.webp"
+  }
+]

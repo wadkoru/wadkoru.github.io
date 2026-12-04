@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/CIC_Farm_Hingurakgoda_%28Sri_Lanka%29_en2015_%2816%29.jpg/1280px-CIC_Farm_Hingurakgoda_%28Sri_Lanka%29_en2015_%2816%29.jpg",
+    "author": "Pierre André Leclercq",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CIC_Farm_Hingurakgoda_(Sri_Lanka)_en2015_(16).jpg",
+    "width": 4000,
+    "height": 3000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flat-leaved_Vanilla_%286789058148%29.jpg/1280px-Flat-leaved_Vanilla_%286789058148%29.jpg",
+    "author": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flat-leaved_Vanilla_(6789058148).jpg",
+    "width": 4000,
+    "height": 3000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/2021_Poznan_Palm_house_vanilla.jpg/1280px-2021_Poznan_Palm_house_vanilla.jpg",
+    "author": "Qasinka",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Poznan_Palm_house_vanilla.jpg",
+    "width": 3672,
+    "height": 2754,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jardin_des_pantes_Paris_Vanilla_planifolia.JPG/1280px-Jardin_des_pantes_Paris_Vanilla_planifolia.JPG",
+    "author": "Rémih",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jardin_des_pantes_Paris_Vanilla_planifolia.JPG",
+    "width": 1536,
+    "height": 2048,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Especies5.jpg",
+    "author": "No machine-readable author provided. Jolle~commonswiki assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Especies5.jpg",
+    "width": 1200,
+    "height": 1600,
+    "file": "photo-5.webp"
+  }
+]

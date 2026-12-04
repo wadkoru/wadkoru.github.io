@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Baden-W%C3%BCrttemberg%2C_Uhingen%2C_NSG_1116_B%C3%A4rentobel_08.jpg/1280px-Baden-W%C3%BCrttemberg%2C_Uhingen%2C_NSG_1116_B%C3%A4rentobel_08.jpg",
+    "author": "Jogo.obb",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baden-W%C3%BCrttemberg,_Uhingen,_NSG_1116_B%C3%A4rentobel_08.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Equisetum_hyemale_%28subsp._hyemale%29_sl16.jpg/1280px-Equisetum_hyemale_%28subsp._hyemale%29_sl16.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Equisetum_hyemale_(subsp._hyemale)_sl16.jpg",
+    "width": 6077,
+    "height": 2893,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Equisetum_hyemale_%28subsp._hyemale%29_sl13.jpg/1280px-Equisetum_hyemale_%28subsp._hyemale%29_sl13.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Equisetum_hyemale_(subsp._hyemale)_sl13.jpg",
+    "width": 5643,
+    "height": 3036,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Equisetum_hyemale_%28subsp._hyemale%29_sl5.jpg/1280px-Equisetum_hyemale_%28subsp._hyemale%29_sl5.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Equisetum_hyemale_(subsp._hyemale)_sl5.jpg",
+    "width": 3096,
+    "height": 4128,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Altrhein_Neuburgweier_LSG_BW_KA_b.JPG/1280px-Altrhein_Neuburgweier_LSG_BW_KA_b.JPG",
+    "author": "Günter Josef Radig",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Altrhein_Neuburgweier_LSG_BW_KA_b.JPG",
+    "width": 4608,
+    "height": 2592,
+    "file": "photo-5.webp"
+  }
+]

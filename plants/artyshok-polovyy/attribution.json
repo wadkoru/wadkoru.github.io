@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Artichoke_heads_stuck_in_ice.jpg/1280px-Artichoke_heads_stuck_in_ice.jpg",
+    "author": "Jeffery Martin",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Artichoke_heads_stuck_in_ice.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/20210620_Hortus_botanicus_Leiden_-_Cynara_cardunculus_%28leaves%29.jpg/1280px-20210620_Hortus_botanicus_Leiden_-_Cynara_cardunculus_%28leaves%29.jpg",
+    "author": "Rudolphous",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20210620_Hortus_botanicus_Leiden_-_Cynara_cardunculus_(leaves).jpg",
+    "width": 3024,
+    "height": 4032,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/20210620_Hortus_botanicus_Leiden_-_Cynara_cardunculus.jpg/1280px-20210620_Hortus_botanicus_Leiden_-_Cynara_cardunculus.jpg",
+    "author": "Rudolphous",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20210620_Hortus_botanicus_Leiden_-_Cynara_cardunculus.jpg",
+    "width": 3024,
+    "height": 4032,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/34.1-Cynara_cardunculus%2C_Artischocke%2C_Kloster_Michaelstein%2C_02-08-2015.jpg/1280px-34.1-Cynara_cardunculus%2C_Artischocke%2C_Kloster_Michaelstein%2C_02-08-2015.jpg",
+    "author": "Burkhard Achilles",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:34.1-Cynara_cardunculus,_Artischocke,_Kloster_Michaelstein,_02-08-2015.jpg",
+    "width": 4272,
+    "height": 2848,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Artichaut_mont%C3%A9_en_hauteur.JPG/1280px-Artichaut_mont%C3%A9_en_hauteur.JPG",
+    "author": "Dinkum",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Artichaut_mont%C3%A9_en_hauteur.JPG",
+    "width": 3749,
+    "height": 3003,
+    "file": "photo-5.webp"
+  }
+]

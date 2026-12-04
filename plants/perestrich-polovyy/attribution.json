@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Augentrost_bei_Oberjoch.jpg/1280px-Augentrost_bei_Oberjoch.jpg",
+    "author": "Stephan Sprinz",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Augentrost_bei_Oberjoch.jpg",
+    "width": 3712,
+    "height": 3712,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/20220620_135515_eyebright.jpg/1280px-20220620_135515_eyebright.jpg",
+    "author": "Tim Redmond",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20220620_135515_eyebright.jpg",
+    "width": 3024,
+    "height": 4032,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Euphrasia_officinalis_-_img_26607.jpg/1280px-Euphrasia_officinalis_-_img_26607.jpg",
+    "author": "Pmau",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euphrasia_officinalis_-_img_26607.jpg",
+    "width": 4080,
+    "height": 2720,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/An_eyebright_%28Heiterwanger_See%29_%2815618460639%29.jpg/1280px-An_eyebright_%28Heiterwanger_See%29_%2815618460639%29.jpg",
+    "author": "David Short from Windsor, UK",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:An_eyebright_(Heiterwanger_See)_(15618460639).jpg",
+    "width": 2200,
+    "height": 3060,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Euphrasia_officinalis_%28Scheidegg_Emmetten%29.jpg/1280px-Euphrasia_officinalis_%28Scheidegg_Emmetten%29.jpg",
+    "author": "Arkelin",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euphrasia_officinalis_(Scheidegg_Emmetten).jpg",
+    "width": 2607,
+    "height": 1930,
+    "file": "photo-5.webp"
+  }
+]

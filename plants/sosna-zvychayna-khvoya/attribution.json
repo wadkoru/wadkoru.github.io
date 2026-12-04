@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/BjellandstrandTrom%C3%B8y_%287%29.jpg/1280px-BjellandstrandTrom%C3%B8y_%287%29.jpg",
+    "author": "Krg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BjellandstrandTrom%C3%B8y_(7).jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/2018-08-29_%C3%85land_by_Olaf_Kosinsky_7584.jpg/1280px-2018-08-29_%C3%85land_by_Olaf_Kosinsky_7584.jpg",
+    "author": "Olaf Kosinsky",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-08-29_%C3%85land_by_Olaf_Kosinsky_7584.jpg",
+    "width": 5184,
+    "height": 3456,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/2018-08-29_%C3%85land_by_Olaf_Kosinsky_7585.jpg/1280px-2018-08-29_%C3%85land_by_Olaf_Kosinsky_7585.jpg",
+    "author": "Olaf Kosinsky",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-08-29_%C3%85land_by_Olaf_Kosinsky_7585.jpg",
+    "width": 5184,
+    "height": 3456,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/2019_Baum_bei_Ungelstetten_07.jpg/1280px-2019_Baum_bei_Ungelstetten_07.jpg",
+    "author": "Derzno",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Baum_bei_Ungelstetten_07.jpg",
+    "width": 5184,
+    "height": 3456,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Breite-Kluft-Aussicht.jpg/1280px-Breite-Kluft-Aussicht.jpg",
+    "author": "Geoprofi Lars",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Breite-Kluft-Aussicht.jpg",
+    "width": 3456,
+    "height": 5184,
+    "file": "photo-5.webp"
+  }
+]

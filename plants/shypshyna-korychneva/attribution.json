@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Rosa_majalis_flower_bud.jpg/1280px-Rosa_majalis_flower_bud.jpg",
+    "author": "MurielBendel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_majalis_flower_bud.jpg",
+    "width": 3168,
+    "height": 4224,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Rosa_majalis_flower.jpg/1280px-Rosa_majalis_flower.jpg",
+    "author": "MurielBendel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_majalis_flower.jpg",
+    "width": 3168,
+    "height": 4224,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Rosa_majalis_kz02.jpg/1280px-Rosa_majalis_kz02.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_majalis_kz02.jpg",
+    "width": 3068,
+    "height": 4295,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Rosa_majalis_2018-05-04_0624.jpg/1280px-Rosa_majalis_2018-05-04_0624.jpg",
+    "author": "Salicyna",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_majalis_2018-05-04_0624.jpg",
+    "width": 4062,
+    "height": 3047,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/20220605_Hortus_Botanicus_91_-_Kaneelroos_%28Rosa_majalis%29.jpg/1280px-20220605_Hortus_Botanicus_91_-_Kaneelroos_%28Rosa_majalis%29.jpg",
+    "author": "Rudolphous",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20220605_Hortus_Botanicus_91_-_Kaneelroos_(Rosa_majalis).jpg",
+    "width": 4032,
+    "height": 3024,
+    "file": "photo-5.webp"
+  }
+]

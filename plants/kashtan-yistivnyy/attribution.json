@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Burnt_but_living_tree_%2826318354509%29.jpg/1280px-Burnt_but_living_tree_%2826318354509%29.jpg",
+    "author": "VillageHero from Ulm, Germany",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burnt_but_living_tree_(26318354509).jpg",
+    "width": 3888,
+    "height": 5184,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/20161016_016_Kessel_Weerdbeemden._%2830249603602%29.jpg/1280px-20161016_016_Kessel_Weerdbeemden._%2830249603602%29.jpg",
+    "author": "Jac. Janssen from Baarlo lb, NL",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20161016_016_Kessel_Weerdbeemden._(30249603602).jpg",
+    "width": 5184,
+    "height": 3456,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/2023-12-02_Castanea_sativa.jpg/1280px-2023-12-02_Castanea_sativa.jpg",
+    "author": "Burkhard Mücke",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-12-02_Castanea_sativa.jpg",
+    "width": 3400,
+    "height": 5100,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Castagno_-_Pr%C3%A0_di_Segonzano.jpg/1280px-Castagno_-_Pr%C3%A0_di_Segonzano.jpg",
+    "author": "Syrio",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castagno_-_Pr%C3%A0_di_Segonzano.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Castagno_2.jpg/1280px-Castagno_2.jpg",
+    "author": "Rosapicci",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castagno_2.jpg",
+    "width": 3456,
+    "height": 4608,
+    "file": "photo-5.webp"
+  }
+]

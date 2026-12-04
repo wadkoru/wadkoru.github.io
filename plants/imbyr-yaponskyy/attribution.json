@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Zingiber_mioga_Bl%C3%BCten_in_Hasenm%C3%BChlen-Garten_Alzenau.jpg/1280px-Zingiber_mioga_Bl%C3%BCten_in_Hasenm%C3%BChlen-Garten_Alzenau.jpg",
+    "author": "Jeanne-Hasenmuehle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zingiber_mioga_Bl%C3%BCten_in_Hasenm%C3%BChlen-Garten_Alzenau.jpg",
+    "width": 3888,
+    "height": 5184,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Zingiber_mioga_Bl%C3%BCtenknospem.jpg/1280px-Zingiber_mioga_Bl%C3%BCtenknospem.jpg",
+    "author": "Jeanne-Hasenmuehle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zingiber_mioga_Bl%C3%BCtenknospem.jpg",
+    "width": 5184,
+    "height": 3888,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hana-myouga.JPG/1280px-Hana-myouga.JPG",
+    "author": "Uo3rt",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hana-myouga.JPG",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sold_hana-myouga.JPG/1280px-Sold_hana-myouga.JPG",
+    "author": "Uo3rt",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sold_hana-myouga.JPG",
+    "width": 3456,
+    "height": 4608,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Myoga_for_sale_-_Tokyo_area_-_April_16_2019.jpeg/1280px-Myoga_for_sale_-_Tokyo_area_-_April_16_2019.jpeg",
+    "author": "Nesnad",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Myoga_for_sale_-_Tokyo_area_-_April_16_2019.jpeg",
+    "width": 4032,
+    "height": 3024,
+    "file": "photo-5.webp"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2_Ahornb%C3%A4ume_in_Friesau_am_M%C3%BChlteich_%282018-05-01_Naturdenkmal_ND_SOK_33%29.jpg/1280px-2_Ahornb%C3%A4ume_in_Friesau_am_M%C3%BChlteich_%282018-05-01_Naturdenkmal_ND_SOK_33%29.jpg",
+    "author": "Toni Wöhrl",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2_Ahornb%C3%A4ume_in_Friesau_am_M%C3%BChlteich_(2018-05-01_Naturdenkmal_ND_SOK_33).jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Ask_i_Totenvika.jpg/1280px-Ask_i_Totenvika.jpg",
+    "author": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ask_i_Totenvika.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alberi_Vercelli_7.jpg/1280px-Alberi_Vercelli_7.jpg",
+    "author": "Ivan Ruggiero\nI'd appreciate if you could mail me (ivanrugg+credit@gmail.com) if you want to use this picture out of the Wikimedia project scope. Please attribute as: Ivan Ruggiero (Wikimedia)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alberi_Vercelli_7.jpg",
+    "width": 3072,
+    "height": 4080,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ash_Tree_-_Flickr_-_D_H_Wright.jpg/1280px-Ash_Tree_-_Flickr_-_D_H_Wright.jpg",
+    "author": "David Wright",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ash_Tree_-_Flickr_-_D_H_Wright.jpg",
+    "width": 4000,
+    "height": 3000,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/AshIreland.JPG/1280px-AshIreland.JPG",
+    "author": "Notafly",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AshIreland.JPG",
+    "width": 3000,
+    "height": 4000,
+    "file": "photo-5.webp"
+  }
+]

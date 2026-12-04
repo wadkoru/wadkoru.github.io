@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Heilbronn_-_B%C3%B6ckingen_-_Kreuzgrund_-_mehrst%C3%A4mmige_Kiefer_im_Morgenlicht_%283.1%29.jpg/1280px-Heilbronn_-_B%C3%B6ckingen_-_Kreuzgrund_-_mehrst%C3%A4mmige_Kiefer_im_Morgenlicht_%283.1%29.jpg",
+    "author": "Roman Eisele",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heilbronn_-_B%C3%B6ckingen_-_Kreuzgrund_-_mehrst%C3%A4mmige_Kiefer_im_Morgenlicht_(3.1).jpg",
+    "width": 8230,
+    "height": 6272,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/20220619_Ch%C3%A2teau_des_ducs_de_Lorraine_Sierck-les-Bains_27.jpg/1280px-20220619_Ch%C3%A2teau_des_ducs_de_Lorraine_Sierck-les-Bains_27.jpg",
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20220619_Ch%C3%A2teau_des_ducs_de_Lorraine_Sierck-les-Bains_27.jpg",
+    "width": 6016,
+    "height": 4016,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Baum_-_Pinus_nigra_-_Nadeln%2C_Mefferscheid%2C_Belgien.jpg/1280px-Baum_-_Pinus_nigra_-_Nadeln%2C_Mefferscheid%2C_Belgien.jpg",
+    "author": "Horst J. Meuter",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baum_-_Pinus_nigra_-_Nadeln,_Mefferscheid,_Belgien.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/2_Schwarzkiefern_Buxtehude_am_Hamburger_Berg_II.jpg/1280px-2_Schwarzkiefern_Buxtehude_am_Hamburger_Berg_II.jpg",
+    "author": "JensUebe",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2_Schwarzkiefern_Buxtehude_am_Hamburger_Berg_II.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Pinus_nigra_%28subsp._nigra%29_sl1.jpg/1280px-Pinus_nigra_%28subsp._nigra%29_sl1.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinus_nigra_(subsp._nigra)_sl1.jpg",
+    "width": 3096,
+    "height": 4128,
+    "file": "photo-5.webp"
+  }
+]

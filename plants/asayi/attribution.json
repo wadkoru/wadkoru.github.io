@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Desde_la_palapa_0.jpg/1280px-Desde_la_palapa_0.jpg",
+    "author": "Xemenendura",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Desde_la_palapa_0.jpg",
+    "width": 3000,
+    "height": 4000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Arara-Vermelha%2C_Ara_chloropterus_comendo_a%C3%A7a%C3%AD.jpg/1280px-Arara-Vermelha%2C_Ara_chloropterus_comendo_a%C3%A7a%C3%AD.jpg",
+    "author": "Fred Almeida2016",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arara-Vermelha,_Ara_chloropterus_comendo_a%C3%A7a%C3%AD.jpg",
+    "width": 2248,
+    "height": 4000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Euterpe_oleracea_salu.jpg/1280px-Euterpe_oleracea_salu.jpg",
+    "author": "Vihelik",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Euterpe_oleracea_salu.jpg",
+    "width": 3264,
+    "height": 2448,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Arecaceae-_Euterpe_oleracea_%28acai%29_%26_Greater_Ani.jpg/1280px-Arecaceae-_Euterpe_oleracea_%28acai%29_%26_Greater_Ani.jpg",
+    "author": "Kristof Zyskowski &amp; Yulia Bereshpolova",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arecaceae-_Euterpe_oleracea_(acai)_%26_Greater_Ani.jpg",
+    "width": 1523,
+    "height": 2000,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Arecaceae-_Euterpe_oleracea_%28acai%29.jpg/1280px-Arecaceae-_Euterpe_oleracea_%28acai%29.jpg",
+    "author": "Kristof Zyskowski &amp; Yulia Bereshpolova",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arecaceae-_Euterpe_oleracea_(acai).jpg",
+    "width": 1347,
+    "height": 2000,
+    "file": "photo-5.webp"
+  }
+]

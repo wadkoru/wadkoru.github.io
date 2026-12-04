@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Panschwitz-Kuckau%2C_Klostergarten%2C_Heilziest.jpg/1280px-Panschwitz-Kuckau%2C_Klostergarten%2C_Heilziest.jpg",
+    "author": "Dguendel",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panschwitz-Kuckau,_Klostergarten,_Heilziest.jpg",
+    "width": 3456,
+    "height": 5184,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Betonica_officinalis_%28Stachys_officinalis%29_TK_2021-07-03_1.jpg/1280px-Betonica_officinalis_%28Stachys_officinalis%29_TK_2021-07-03_1.jpg",
+    "author": "T. Kebert",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Betonica_officinalis_(Stachys_officinalis)_TK_2021-07-03_1.jpg",
+    "width": 3143,
+    "height": 4714,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Stachys_officinalis_kz06.jpg/1280px-Stachys_officinalis_kz06.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stachys_officinalis_kz06.jpg",
+    "width": 4608,
+    "height": 3072,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Stachys_officinalis_Bukwica_zwyczajna_2020-07-12_01.jpg/1280px-Stachys_officinalis_Bukwica_zwyczajna_2020-07-12_01.jpg",
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stachys_officinalis_Bukwica_zwyczajna_2020-07-12_01.jpg",
+    "width": 3187,
+    "height": 4250,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Betonica_officinalis_%28subsp._officinalis%29_sl3.jpg/1280px-Betonica_officinalis_%28subsp._officinalis%29_sl3.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Betonica_officinalis_(subsp._officinalis)_sl3.jpg",
+    "width": 3096,
+    "height": 4128,
+    "file": "photo-5.webp"
+  }
+]

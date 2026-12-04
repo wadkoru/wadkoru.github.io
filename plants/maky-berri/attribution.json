@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Fruto_de_Camucamu.jpg/1280px-Fruto_de_Camucamu.jpg",
+    "author": "Túllio M Franca",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruto_de_Camucamu.jpg",
+    "width": 2250,
+    "height": 4000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Fruto_de_Myrciaria_dubia.jpg/1280px-Fruto_de_Myrciaria_dubia.jpg",
+    "author": "Túllio F",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruto_de_Myrciaria_dubia.jpg",
+    "width": 2250,
+    "height": 4000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Camu-camu_-_Myrciaria_dubia.jpg/1280px-Camu-camu_-_Myrciaria_dubia.jpg",
+    "author": "Fred Almeida2016",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camu-camu_-_Myrciaria_dubia.jpg",
+    "width": 4000,
+    "height": 2248,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Camucamu_seeds.jpg/1280px-Camucamu_seeds.jpg",
+    "author": "No machine-readable author provided. Jdettner~commonswiki assumed (based on copyright claims).",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Camucamu_seeds.jpg",
+    "width": 2592,
+    "height": 1944,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Camu-camu.JPG/1280px-Camu-camu.JPG",
+    "author": "LeRoc",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camu-camu.JPG",
+    "width": 1448,
+    "height": 1931,
+    "file": "photo-5.webp"
+  }
+]

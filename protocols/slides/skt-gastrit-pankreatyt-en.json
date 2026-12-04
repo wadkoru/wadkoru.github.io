@@ -1,0 +1,375 @@
+{
+  "slug": "skt-gastrit-pankreatyt",
+  "lang": "en",
+  "title": "GI: Gastritis, Pancreatitis, Bulbitis",
+  "totalSlides": 22,
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "eyebrow": "EVIDENCE-BASED PHYTOTHERAPY · GI RECOVERY",
+      "title": "Gastritis · Pancreatitis · Bulbitis",
+      "subtitle": "Biochemistry of injury · Plant properties · Scientific evidence base for restoring the mucosa and pancreas",
+      "tags": ["18-week protocol", "3 phases", "8 plants", "PubMed · NEJM · Gut"]
+    },
+    {
+      "id": 2,
+      "type": "toc",
+      "title": "DOCUMENT STRUCTURE",
+      "subtitle": "What you'll find in this document",
+      "sections": [
+        { "num": "01", "title": "Biochemistry of injury", "desc": "What happens in the stomach, duodenal bulb and pancreas at the molecular level" },
+        { "num": "02", "title": "History of treatment", "desc": "From ancient remedies to the discovery of H. pylori and modern approaches" },
+        { "num": "03", "title": "Plant properties", "desc": "8 protocol plants — phytochemistry, targets, mechanism of recovery" },
+        { "num": "04", "title": "Evidence base", "desc": "Clinical studies, references to PubMed, NEJM, Gut" },
+        { "num": "05", "title": "Phased protocol", "desc": "18-week scheme: protect → regenerate → consolidate" },
+        { "num": "06", "title": "Safety and limits", "desc": "When phytotherapy is appropriate, and when a doctor is needed" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "overview",
+      "title": "UNDERSTANDING THE CONDITION",
+      "subtitle": "Three diagnoses — one chain of injury",
+      "intro": "Gastritis, bulbitis and pancreatitis often occur together, because they are sequential links of a single digestive tract. Inflammation above changes the environment below — and vice versa.",
+      "columns": [
+        {
+          "title": "Gastritis",
+          "label": "Inflammation of the stomach lining",
+          "desc": "The protective mucus layer thins, acid and H. pylori contact the wall → erosions, pain, heartburn."
+        },
+        {
+          "title": "Bulbitis / duodenitis",
+          "label": "Inflammation of the duodenal bulb",
+          "desc": "Acidic content from the stomach damages the start of the gut; frequent zone of erosions and duodenopathy."
+        },
+        {
+          "title": "Pancreatitis",
+          "label": "Inflammation of the pancreas",
+          "desc": "Enzyme outflow is disrupted, the gland begins to 'digest' itself → fibrosis, loss of function."
+        }
+      ],
+      "chain": ["Esophagus", "Stomach", "Duodenal bulb", "Pancreas"]
+    },
+    {
+      "id": 4,
+      "type": "section-header",
+      "num": "01",
+      "badge": "MOST IMPORTANT",
+      "title": "Biochemistry of injury",
+      "subtitle": "What actually happens in the body in gastritis, bulbitis and pancreatitis — at the level of bacteria, cells and molecules."
+    },
+    {
+      "id": 5,
+      "type": "mechanism",
+      "step": "BIOCHEMISTRY · STEP 1",
+      "title": "H. pylori: how the bacterium survives acid",
+      "intro": "Helicobacter pylori is the main infectious driver of chronic gastritis. Its key weapon is the enzyme urease.",
+      "blocks": [
+        { "label": "Urease", "desc": "Splits urea → ammonia. Ammonia neutralizes acid around the bacterium — it survives at pH 1–2." },
+        { "label": "Protective biofilm", "desc": "The bacterium hides under a mucus layer and forms a biofilm, out of reach of many agents." },
+        { "label": "CagA/VacA toxins", "desc": "Inject proteins into stomach cells → damage, vacuolation, triggering of inflammation." },
+        { "label": "Chronification", "desc": "The immune system cannot clear the focus → years of smoldering inflammation, erosions, ulcer risk." }
+      ],
+      "insight": "Plant agents work exactly where the bacterium breaks down — disrupting biofilm, blocking urease, and quenching the inflammatory cascade it launches."
+    },
+    {
+      "id": 6,
+      "type": "cascade",
+      "step": "BIOCHEMISTRY · STEP 2",
+      "title": "The inflammatory cascade: the NF-κB axis",
+      "intro": "Cell damage activates NF-κB — the master 'switch' of inflammation. It triggers production of cytokines that sustain and amplify destruction of the mucosa.",
+      "steps": [
+        { "n": "1", "label": "Trigger", "desc": "H. pylori, acid, toxins" },
+        { "n": "2", "label": "NF-κB activation", "desc": "Nuclear factor 'switches on' inflammatory genes" },
+        { "n": "3", "label": "Cytokines ↑", "desc": "IL-1β · TNF-α · IL-6 — mediators of pain and swelling" },
+        { "n": "4", "label": "COX-2 ↑", "desc": "Rise in inflammatory prostaglandins" },
+        { "n": "5", "label": "Tissue destruction", "desc": "Erosions, swelling, pain, chronification" }
+      ],
+      "interventions": [
+        "Phyllanthus (Chanca Piedra) blocks NF-κB → less IL-1β, TNF-α, IL-6",
+        "Andrographis inhibits COX-2, supports glutathione in cells",
+        "Aloe + DGL licorice restore the protective mucus layer and PGE2"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "balance",
+      "step": "BIOCHEMISTRY · STEP 3",
+      "title": "The pancreas and the mucosal barrier",
+      "left": {
+        "title": "Pancreas: self-digestion",
+        "items": [
+          "Enzymes activate inside the gland rather than in the gut",
+          "The gland begins to 'digest' its own tissue",
+          "Oxidative stress depletes glutathione in acinar cells",
+          "Chronic inflammation → fibrosis → loss of enzyme function",
+          "The endocrine part suffers too — β-cells (diabetes risk)"
+        ]
+      },
+      "right": {
+        "title": "Mucosa: a broken defense balance",
+        "aggressors": ["Hydrochloric acid, pepsin", "H. pylori, toxins", "Bile reflux, NSAIDs"],
+        "defense": ["Mucus (mucin) + bicarbonate", "Prostaglandin PGE2", "Blood supply, regeneration"]
+      },
+      "insight": "Phytotherapy shifts the balance back: strengthens mucin and PGE2, quenches the aggressive side. Milk thistle + Gymnema → liver support and β-cell regeneration."
+    },
+    {
+      "id": 8,
+      "type": "section-header",
+      "num": "02",
+      "badge": "CONTEXT",
+      "title": "History of treatment",
+      "subtitle": "How humanity treated stomach diseases for millennia — and how one discovery in 1982 overturned the understanding of gastritis."
+    },
+    {
+      "id": 9,
+      "type": "timeline",
+      "title": "HISTORY OF METHODS",
+      "subtitle": "From ancient resins to bacterial theory",
+      "events": [
+        { "era": "Antiquity", "label": "Mastic & aloe", "desc": "In Greece and Egypt, mastic tree resin and aloe juice were used for stomach pain and ulcers." },
+        { "era": "19th–20th c.", "label": "Acid theory", "desc": "Gastritis and ulcers were explained by excess acid. Treatment — antacids, diet, rest." },
+        { "era": "1982", "label": "Discovery of H. pylori", "desc": "Marshall and Warren proved: the cause is a bacterium, not just stress and acid. Nobel Prize 2005." },
+        { "era": "1998", "label": "Mastic against H. pylori", "desc": "Published in NEJM: mastic resin kills H. pylori — an ancient remedy received scientific confirmation." },
+        { "era": "Today", "label": "Integrative approach", "desc": "H. pylori eradication + mucosal recovery. Plants are studied as evidence-based support for primary treatment." }
+      ],
+      "insight": "The best 'folk' remedies often had a real biochemical basis — science simply explained how they work."
+    },
+    {
+      "id": 10,
+      "type": "section-header",
+      "num": "03",
+      "badge": "HEART OF THE PROTOCOL",
+      "title": "Plant properties",
+      "subtitle": "Eight plants — each chosen for a specific molecular target: biofilm, NF-κB, mucin, glutathione, β-cells."
+    },
+    {
+      "id": 11,
+      "type": "plants",
+      "step": "PLANTS · PHASE 1 — PROTECT & ERADICATE",
+      "subtitle": "Protocol plants — in depth",
+      "plants": [
+        {
+          "name": "Chios Mastic",
+          "latin": "Pistacia lentiscus",
+          "phase": 1,
+          "compounds": "Triterpenic acids: masticadienonic, oleanolic, isomasticadienolic.",
+          "mechanism": "Disrupts the H. pylori cell membrane, blocks urease and biofilm. Stimulates proliferation of mucosal cells.",
+          "indication": "H. pylori, erosive gastritis, bulbitis, duodenopathy.",
+          "study": "NEJM 1998 (Huwez): mastic kills H. pylori in vivo."
+        },
+        {
+          "name": "Aloe Vera",
+          "latin": "Aloe barbadensis miller",
+          "phase": 1,
+          "compounds": "Acemannan (polysaccharide), anthraquinones without aloin.",
+          "mechanism": "Forms a protective film on the mucosa, suppresses histamine, activates fibroblasts → collagen synthesis and healing of erosions.",
+          "indication": "Esophagopathy, gastritis, reflux (cardiac insufficiency).",
+          "study": "Langmead 2004; Panahi 2015 — aloe in GI inflammation."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "plants",
+      "step": "PLANTS · PHASE 1 — MUCOSA & INFLAMMATION",
+      "subtitle": "Protocol plants — in depth",
+      "plants": [
+        {
+          "name": "Licorice (DGL)",
+          "latin": "Glycyrrhiza glabra",
+          "phase": 1,
+          "compounds": "Liquiritin, isoliquiritigenin, glycyrrhiza flavonoids (glycyrrhizin-free).",
+          "mechanism": "Stimulates mucous cells to produce mucin (the protective layer). Raises PGE2 → better blood supply and mucosal healing.",
+          "indication": "Erosions of the esophagus, stomach and duodenum — across the whole chain.",
+          "study": "Morgan 1982 (Gut): DGL in healing of gastric ulcers."
+        },
+        {
+          "name": "Phyllanthus niruri",
+          "latin": "Phyllanthus niruri",
+          "phase": 1,
+          "compounds": "Phyllanthin, geraniin, ellagic acid, hypophyllanthin.",
+          "mechanism": "Blocks NF-κB — the main inflammatory factor; inhibits IL-1β, TNF-α, IL-6. Marked antioxidant action.",
+          "indication": "Erythematous gastropathy, active gastritis, H. pylori.",
+          "study": "J Ethnopharmacol 2015 — anti-inflammatory action of Phyllanthus."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "plants",
+      "step": "PLANTS · PHASE 1–2 — PANCREAS & LIVER",
+      "subtitle": "Protocol plants — in depth",
+      "plants": [
+        {
+          "name": "Andrographis",
+          "latin": "Andrographis paniculata",
+          "phase": 1,
+          "compounds": "Andrographolide (a diterpene lactone).",
+          "mechanism": "Raises intracellular glutathione (GSH) in acinar cells → protection from self-digestion. Inhibits COX-2.",
+          "indication": "Chronic pancreatitis, erosive bulbitis, anti-H. pylori.",
+          "study": "Phytother Res 2018 — andrographolide and GI inflammation."
+        },
+        {
+          "name": "Milk Thistle",
+          "latin": "Silybum marianum",
+          "phase": 2,
+          "compounds": "Silymarin: silybin, silydianin, silychristin.",
+          "mechanism": "Activates RNA polymerase I in hepatocytes → liver regeneration; protects membranes, improves bile secretion.",
+          "indication": "Liver injury, bile normalization → less pressure on pancreatic ducts.",
+          "study": "Saller 2001 (Drugs) — silymarin and hepatoprotection."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "plants",
+      "step": "PLANTS · PHASE 2–3 — REGENERATION & BALANCE",
+      "subtitle": "Protocol plants — in depth",
+      "plants": [
+        {
+          "name": "Gymnema",
+          "latin": "Gymnema sylvestre",
+          "phase": 2,
+          "compounds": "Gymnemic acid (a triterpene saponin).",
+          "mechanism": "Activates the transcription factor PDX-1 → differentiation of stem cells into β-cells. Raises SOD and catalase.",
+          "indication": "Chronic pancreatitis — β-cell regeneration, enzyme secretion.",
+          "study": "Persaud 1999 (J Endocrinol) — effect on β-cells."
+        },
+        {
+          "name": "Triphala",
+          "latin": "Emblica + Terminalia chebula + bellirica",
+          "phase": 3,
+          "compounds": "Tannins, ellagic and gallic acids, stable vitamin C.",
+          "mechanism": "Prebiotic for Lactobacillus / Bifidobacterium → butyrate synthesis and barrier restoration. Vitamin C — collagen cofactor.",
+          "indication": "GI dysbiosis, healing of duodenal erosions, detoxification.",
+          "study": "Reviews of Triphala as prebiotic and antioxidant."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "logic-table",
+      "title": "SELECTION LOGIC",
+      "subtitle": "Breakdown → plant → what it restores",
+      "intro": "Each plant closes a specific link in the pathogenesis. Together they cover the entire chain of injury.",
+      "rows": [
+        { "problem": "H. pylori survives under a biofilm", "plant": "Mastic", "result": "Disrupts the bacterium's membrane and biofilm" },
+        { "problem": "NF-κB triggers inflammatory cytokines", "plant": "Phyllanthus", "result": "Blocks NF-κB → ↓ IL-1β, TNF-α, IL-6" },
+        { "problem": "Thin protective mucus layer", "plant": "DGL licorice + Aloe", "result": "↑ mucin, PGE2, film on the mucosa" },
+        { "problem": "Glutathione of acinar cells depleted", "plant": "Andrographis", "result": "↑ GSH, protection from self-digestion" },
+        { "problem": "Loss of pancreatic β-cells", "plant": "Gymnema", "result": "Activates PDX-1 → β-cell regeneration" },
+        { "problem": "Dysbiosis and slow healing of erosions", "plant": "Triphala", "result": "Prebiotic + vitamin C for collagen" }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "section-header",
+      "num": "04",
+      "badge": "HONEST SCIENCE",
+      "title": "Evidence base",
+      "subtitle": "What clinical studies show — without overstatement. Where the evidence is strong, and where it is still limited."
+    },
+    {
+      "id": 17,
+      "type": "studies",
+      "title": "KEY STUDIES",
+      "subtitle": "What the protocol rests on",
+      "studies": [
+        { "journal": "NEJM, 1998", "finding": "Mastic kills H. pylori", "desc": "Huwez et al. — mastic resin shows bactericidal activity against H. pylori." },
+        { "journal": "Gut, 1982", "finding": "DGL licorice & ulcer", "desc": "Morgan et al. — deglycyrrhizinated licorice aided healing of gastric ulcers." },
+        { "journal": "J Endocrinol, 1999", "finding": "Gymnema & β-cells", "desc": "Persaud et al. — gymnema affects the function of pancreatic β-cells." },
+        { "journal": "Drugs, 2001", "finding": "Silymarin (milk thistle)", "desc": "Saller et al. — review of hepatoprotective action in liver injury." },
+        { "journal": "J Ethnopharmacol, 2015", "finding": "Phyllanthus & inflammation", "desc": "Study of the anti-inflammatory and antioxidant effects of Phyllanthus." },
+        { "journal": "Gut, 2017", "finding": "Maastricht V Consensus", "desc": "Current standard for managing H. pylori infection — basis for integration." }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "evidence",
+      "title": "INTELLECTUAL HONESTY",
+      "subtitle": "What's proven, and what's still a hypothesis",
+      "strong": [
+        "Bactericidal action of mastic against H. pylori (NEJM)",
+        "DGL licorice in ulcer healing (controlled data)",
+        "Silymarin as a hepatoprotector (large body of evidence)",
+        "The NF-κB anti-inflammatory mechanism is well described"
+      ],
+      "limited": [
+        "β-cell regeneration by gymnema — mostly animal models",
+        "Direct studies of milk thistle specifically in pancreatitis are limited",
+        "Many effects shown in vitro, not in large RCTs",
+        "Dosing and duration require further study"
+      ],
+      "position": "Plants are considered as evidence-based SUPPORT for primary treatment, not as its replacement. They reduce inflammation and aid recovery — this is not a promise of guaranteed cure."
+    },
+    {
+      "id": 19,
+      "type": "section-header",
+      "num": "05",
+      "badge": "PRACTICE",
+      "title": "Phased protocol",
+      "subtitle": "18 weeks in three phases: first stop the destruction, then regenerate the pancreas, finally consolidate the result."
+    },
+    {
+      "id": 20,
+      "type": "phases",
+      "title": "PHASE OVERVIEW",
+      "subtitle": "Three phases of recovery · 18 weeks",
+      "phases": [
+        {
+          "num": 1,
+          "weeks": "Weeks 1–6",
+          "title": "Protect + eradicate H. pylori",
+          "goal": "Stop the destruction of the mucosa, suppress H. pylori, protect the pancreas from flare-ups.",
+          "plants": ["Mastic", "Aloe", "DGL licorice", "Phyllanthus", "Andrographis"]
+        },
+        {
+          "num": 2,
+          "weeks": "Weeks 7–12",
+          "title": "Pancreas regeneration",
+          "goal": "Restoring β-cells (PDX-1) and enzyme secretion, final healing of erosions.",
+          "plants": ["Gymnema", "Milk thistle", "Andrographis", "Mastic", "Aloe"]
+        },
+        {
+          "num": 3,
+          "weeks": "Weeks 13–18",
+          "title": "Consolidation + detox",
+          "goal": "Clearing silent inflammation, restoring the microbiome, consolidating the result.",
+          "plants": ["Milk thistle", "Gymnema", "Triphala", "DGL 1×/day"]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "schedule",
+      "title": "SAMPLE DAY · PHASE 1",
+      "subtitle": "What a day of the protocol looks like",
+      "note": "An approximate phase-1 schedule. Exact doses and duration are determined by a doctor based on your condition.",
+      "rows": [
+        { "time": "07:00", "context": "Fasting", "items": ["Aloe Vera gel — 50 ml (room temperature)"] },
+        { "time": "07:10", "context": "Fasting", "items": ["Mastic — 2 caps (critical for H. pylori)"] },
+        { "time": "07:30", "context": "20 min before breakfast", "items": ["DGL licorice — 2 tabs (chew, do not swallow)"] },
+        { "time": "08:00", "context": "Breakfast", "items": ["Phyllanthus — 1 cap", "Andrographis — 1 cap"] },
+        { "time": "14:00", "context": "Lunch", "items": ["Phyllanthus — 1 cap", "Milk thistle — 1 cap"] },
+        { "time": "19:00", "context": "Dinner", "items": ["Andrographis — 1 cap", "Milk thistle — 1 cap"] },
+        { "time": "22:00", "context": "Before sleep", "items": ["Mastic — 2 caps", "Aloe — 30 ml", "Triphala — 2 caps"] }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "disclaimer",
+      "title": "IMPORTANT BEFORE YOU START",
+      "subtitle": "This is educational material, not a medical prescription",
+      "items": [
+        "This material is for information and education and does not replace an in-person consultation with a doctor.",
+        "Acute pancreatitis is a medical emergency. Natural agents are NOT used in it.",
+        "Before any agent — consult a gastroenterologist; especially with comorbidities, pregnancy, or concurrent medications.",
+        "Plants interact with drugs (e.g. silymarin affects liver CYP enzymes). Coordinate with your doctor.",
+        "Phytotherapy is support for primary treatment and recovery, not a guaranteed replacement of therapy.",
+        "If symptoms appear — see a doctor. Do not replace official treatment without consulting a specialist."
+      ]
+    }
+  ]
+}

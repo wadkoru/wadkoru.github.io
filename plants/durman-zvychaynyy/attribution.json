@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/3tSiYi8BZAY.jpg/1280px-3tSiYi8BZAY.jpg",
+    "author": "Человек из Твери",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:3tSiYi8BZAY.jpg",
+    "width": 2560,
+    "height": 2560,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/5gQsJuihuEahzGZTxagw7NWGa4msGD5HjbpaoxDN8oNAO4LN5EQcVP7IQueze2L_IHVwCuLyV2Rj3oj0jzRtrST1.jpg/1280px-5gQsJuihuEahzGZTxagw7NWGa4msGD5HjbpaoxDN8oNAO4LN5EQcVP7IQueze2L_IHVwCuLyV2Rj3oj0jzRtrST1.jpg",
+    "author": "Человек из Твери",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:5gQsJuihuEahzGZTxagw7NWGa4msGD5HjbpaoxDN8oNAO4LN5EQcVP7IQueze2L_IHVwCuLyV2Rj3oj0jzRtrST1.jpg",
+    "width": 2560,
+    "height": 2560,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Bamio%2C_Vilagarc%C3%ADa_de_Arousa%2C_Galiza._090830_028.jpg/1280px-Bamio%2C_Vilagarc%C3%ADa_de_Arousa%2C_Galiza._090830_028.jpg",
+    "author": "Luis Miguel Bugallo Sánchez",
+    "license": "GFDL",
+    "source": "https://commons.wikimedia.org/wiki/File:Bamio,_Vilagarc%C3%ADa_de_Arousa,_Galiza._090830_028.jpg",
+    "width": 2500,
+    "height": 1875,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3DVBGH2TW0E.jpg/1280px-3DVBGH2TW0E.jpg",
+    "author": "Человек из Твери",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:3DVBGH2TW0E.jpg",
+    "width": 1620,
+    "height": 2160,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Dat_str_tat7.JPG/1280px-Dat_str_tat7.JPG",
+    "author": "Skäpperöd",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dat_str_tat7.JPG",
+    "width": 2048,
+    "height": 1536,
+    "file": "photo-5.webp"
+  }
+]

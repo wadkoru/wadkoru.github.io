@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Origanum_dictamnus_GotBot_2015_001.jpg/1280px-Origanum_dictamnus_GotBot_2015_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Averater",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Origanum_dictamnus_GotBot_2015_001.jpg",
+    "width": 5496,
+    "height": 3670,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Origanum_dictamnus_GotBot_2015_002.jpg/1280px-Origanum_dictamnus_GotBot_2015_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Averater",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Origanum_dictamnus_GotBot_2015_002.jpg",
+    "width": 3670,
+    "height": 5496,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Origanum_dictamnus_GotBot_2015_003.jpg/1280px-Origanum_dictamnus_GotBot_2015_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Averater",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Origanum_dictamnus_GotBot_2015_003.jpg",
+    "width": 5496,
+    "height": 3670,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Origanum_dictamnus_kz01.jpg/1280px-Origanum_dictamnus_kz01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Origanum_dictamnus_kz01.jpg",
+    "width": 4608,
+    "height": 3072,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Origanum_dictamnus_kz02.jpg/1280px-Origanum_dictamnus_kz02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Origanum_dictamnus_kz02.jpg",
+    "width": 4608,
+    "height": 3072,
+    "file": "photo-5.webp"
+  }
+]

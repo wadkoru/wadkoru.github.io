@@ -1,0 +1,513 @@
+{
+  "slug": "narcolepsy-review",
+  "lang": "en",
+  "title": "Narcolepsy Type 1 · Scientific Review",
+  "totalSlides": 21,
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "eyebrow": "SCIENTIFIC REVIEW · BIOLOGY & NATURAL SUPPORT",
+      "title": "Narcolepsy",
+      "subtitle": "Type 1",
+      "tags": [
+        "Orexin/hypocretin",
+        "3 directions",
+        "12 agents",
+        "Neuron · Cell · Science"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "toc",
+      "title": "DOCUMENT STRUCTURE",
+      "subtitle": "What you'll find in this document",
+      "sections": [
+        {
+          "num": "01",
+          "title": "The orexin system",
+          "desc": "What orexin is and why 70,000 neurons govern wakefulness"
+        },
+        {
+          "num": "02",
+          "title": "Autoimmune nature",
+          "desc": "Why immunity destroys orexin neurons: genes, triggers, attack"
+        },
+        {
+          "num": "03",
+          "title": "Regeneration",
+          "desc": "What science knows about hypothalamic neurogenesis in adults"
+        },
+        {
+          "num": "04",
+          "title": "Natural agents",
+          "desc": "12 nutraceuticals across 3 directions: immunity, inflammation, neurons"
+        },
+        {
+          "num": "05",
+          "title": "Evidence base",
+          "desc": "Studies from Neuron, Cell, Science and the limits of knowledge"
+        },
+        {
+          "num": "06",
+          "title": "Limits & safety",
+          "desc": "What science does NOT know and when a sleep specialist is essential"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "overview",
+      "title": "UNDERSTANDING THE CONDITION",
+      "subtitle": "The missing conductor of wakefulness",
+      "intro": "Narcolepsy type 1 is not \"laziness\" or psychosomatics. It is the physical loss of a specific population of neurons that produce orexin — the neuropeptide that keeps the brain awake.",
+      "columns": [
+        {
+          "title": "Daytime sleepiness",
+          "label": "excessive, uncontrollable",
+          "desc": "The brain \"falls\" into sleep even by day — the wake signal is missing."
+        },
+        {
+          "title": "Cataplexy",
+          "label": "sudden loss of tone",
+          "desc": "Emotion (laughter) triggers sudden muscle weakness — the hallmark of type 1."
+        },
+        {
+          "title": "Sleep paralysis & hallucinations",
+          "label": "at the edge of sleep",
+          "desc": "REM sleep intrudes into wakefulness: paralysis, vivid hypnagogic imagery."
+        }
+      ],
+      "chain": [
+        "Trigger (infection)",
+        "Autoimmune attack",
+        "Loss of orexin",
+        "Sleep–wake disorder"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "section-header",
+      "num": "01",
+      "badge": "MOST IMPORTANT",
+      "title": "Disease biology",
+      "subtitle": "What happens in the brain at the level of neurons, genes and the immune system."
+    },
+    {
+      "id": 5,
+      "type": "mechanism",
+      "step": "BIOLOGY · STEP 1",
+      "title": "Orexin: conductor of the wakefulness orchestra",
+      "intro": "Orexin (hypocretin) is produced by ~70,000 neurons of the lateral hypothalamus — less than 0.001% of the brain, yet they govern all arousal systems.",
+      "blocks": [
+        {
+          "label": "Discovery 1998",
+          "desc": "Two groups (Yanagisawa, de Lecea) simultaneously found the wakefulness neuropeptide."
+        },
+        {
+          "label": "Projections everywhere",
+          "desc": "Orexin activates histamine, dopamine, noradrenaline, serotonin — all arousal axes."
+        },
+        {
+          "label": "Stability",
+          "desc": "Enough orexin → the brain wakes, focuses, holds emotions steady."
+        },
+        {
+          "label": "Deficiency",
+          "desc": "Little orexin → the \"orchestra plays out of sync\": sleep–wake borders blur."
+        }
+      ],
+      "insight": "Narcolepsy symptoms are a direct consequence of orexin loss, so every support direction aims to protect these neurons."
+    },
+    {
+      "id": 6,
+      "type": "cascade",
+      "step": "BIOLOGY · STEP 2",
+      "title": "Why neurons die: the autoimmune attack",
+      "intro": "The best-supported hypothesis is autoimmune. Autopsies (Thannickal, Neuron 2000) showed loss of over 90% of orexin neurons. This is physical cell death, not a \"glitch\".",
+      "steps": [
+        {
+          "n": "1",
+          "label": "Genetics",
+          "desc": "Almost all patients carry the HLA-DQB1*06:02 allele — a genetic predisposition."
+        },
+        {
+          "n": "2",
+          "label": "Infectious trigger",
+          "desc": "Influenza H1N1 / strep: antibodies cross-react via \"mimicry\" and attack own neurons."
+        },
+        {
+          "n": "3",
+          "label": "Immune attack",
+          "desc": "T-cells and antibodies destroy specifically the orexin neurons of the hypothalamus."
+        },
+        {
+          "n": "4",
+          "label": "90%+ loss",
+          "desc": "Orexin in CSF drops below 110 pg/ml — the diagnostic gold standard."
+        }
+      ],
+      "interventions": [
+        "If the attack is immune and inflammatory — agents that modulate immunity could in theory protect surviving neurons",
+        "Vitamin D3 suppresses Th17 and activates Treg — balances the autoimmune response",
+        "Omega-3 and curcumin calm systemic and neuro-inflammation"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "balance",
+      "step": "BIOLOGY · STEP 3",
+      "title": "Is neuron regeneration possible?",
+      "left": {
+        "title": "The old dogma",
+        "items": [
+          "Neurogenesis only in 2 brain zones",
+          "The hypothalamus was not among them → loss \"forever\"",
+          "Damaged orexin neurons were deemed irreplaceable",
+          "Treatment was limited to symptomatic therapy only",
+          "This shaped therapeutic pessimism"
+        ]
+      },
+      "right": {
+        "title": "New evidence",
+        "aggressors": [
+          "Autoimmune inflammation",
+          "Oxidative stress",
+          "NAD+ deficiency"
+        ],
+        "defense": [
+          "BDNF / NGF factors",
+          "3rd-ventricle tanycytes",
+          "A healthy milieu"
+        ]
+      },
+      "insight": "Kokoeva (Science 2005) and Yoo & Blackshaw (2018): hypothalamic neurogenesis exists. Whether it's sufficient in humans is unknown. Strategy: protect surviving neurons and support the milieu."
+    },
+    {
+      "id": 8,
+      "type": "section-header",
+      "num": "02",
+      "badge": "CONTEXT",
+      "title": "History of understanding",
+      "subtitle": "How science traveled from a mysterious sleepiness to a precise molecular cause."
+    },
+    {
+      "id": 9,
+      "type": "timeline",
+      "title": "HISTORY OF UNDERSTANDING",
+      "subtitle": "From \"sleeping sickness\" to neurobiology",
+      "events": [
+        {
+          "era": "1880",
+          "label": "First description",
+          "desc": "Gélineau coins the term \"narcolepsy\" for sleep attacks with loss of tone."
+        },
+        {
+          "era": "20th c.",
+          "label": "Stimulants",
+          "desc": "Treatment relies on wake-promoting stimulants and antidepressants for cataplexy."
+        },
+        {
+          "era": "1998",
+          "label": "Orexin discovered",
+          "desc": "Two groups describe hypocretin/orexin — the wakefulness neuropeptide."
+        },
+        {
+          "era": "2000",
+          "label": "Neuron loss",
+          "desc": "Thannickal (Neuron): patients lose 90%+ of orexin neurons."
+        },
+        {
+          "era": "Today",
+          "label": "Autoimmune model",
+          "desc": "Narcolepsy type 1 is recognized as autoimmune; neuroprotection research continues."
+        }
+      ],
+      "insight": "Understanding shifted from \"strange sleepiness\" to a precise molecular cause — opening rational targets for support."
+    },
+    {
+      "id": 10,
+      "type": "section-header",
+      "num": "03",
+      "badge": "HEART OF THE REVIEW",
+      "title": "Natural agents",
+      "subtitle": "Twelve agents across three directions: immunity, neuroinflammation, neuroprotection."
+    },
+    {
+      "id": 11,
+      "type": "plants",
+      "step": "DIRECTION 1 · IMMUNOMODULATION",
+      "subtitle": "Agents that influence immunity",
+      "plants": [
+        {
+          "name": "Vitamin D3",
+          "latin": "Cholecalciferol",
+          "phase": 1,
+          "compounds": "A fat-soluble vitamin-hormone; deficiency is common in winter.",
+          "mechanism": "Suppresses Th17 cells and activates regulatory T-cells (Treg) that restrain autoimmune attack (Carlberg, Front Immunol 2019).",
+          "indication": "Balancing the autoimmune response in early stages.",
+          "study": "Carlberg, Front Immunol 2019 — effect on Th17/Treg."
+        },
+        {
+          "name": "Omega-3 (EPA+DHA)",
+          "latin": "Eicosapentaenoic / Docosahexaenoic",
+          "phase": 1,
+          "compounds": "Polyunsaturated fatty acids from fish and algae.",
+          "mechanism": "EPA → resolvins that actively resolve inflammation; DHA is a structural component of neuron membranes (Calder, BBA 2015).",
+          "indication": "Anti-inflammatory CNS support, neuron membrane health.",
+          "study": "Calder, Biochim Biophys Acta 2015 — meta-analysis."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "plants",
+      "step": "DIRECTION 1–2 · INFLAMMATION",
+      "subtitle": "Agents that calm inflammation",
+      "plants": [
+        {
+          "name": "Curcumin",
+          "latin": "Curcuma longa",
+          "phase": 2,
+          "compounds": "A turmeric polyphenol; needs liposomal forms (Meriva, BCM-95).",
+          "mechanism": "Inhibits NF-κB — the master switch of inflammatory genes; modulates Th17/Treg balance (Hewlings & Kalman, Foods 2017).",
+          "indication": "Reducing systemic and neuro-inflammation.",
+          "study": "Hewlings & Kalman, Foods 2017 — curcumin review."
+        },
+        {
+          "name": "Boswellia",
+          "latin": "Boswellia serrata",
+          "phase": 2,
+          "compounds": "Frankincense tree resin; the active acid AKBA.",
+          "mechanism": "A rare natural 5-lipoxygenase (5-LOX) inhibitor → fewer leukotrienes; crosses the blood-brain barrier (Ammon, Phytomedicine 2010).",
+          "indication": "Targeted reduction of CNS neuroinflammation.",
+          "study": "Ammon, Phytomedicine 2010 — AKBA and 5-LOX."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "plants",
+      "step": "DIRECTION 3 · NEUROPROTECTION",
+      "subtitle": "Agents with regenerative potential",
+      "plants": [
+        {
+          "name": "Lion's Mane",
+          "latin": "Hericium erinaceus",
+          "phase": 3,
+          "compounds": "A medicinal mushroom; hericenones and erinacines.",
+          "mechanism": "Uniquely stimulates NGF (nerve growth factor) synthesis in the brain; clinical cognitive improvement (Mori, Phytother Res 2009).",
+          "indication": "Supporting neuron survival and growth.",
+          "study": "Mori, Phytother Res 2009 — NGF and cognition."
+        },
+        {
+          "name": "Gotu Kola / Bacopa",
+          "latin": "Centella asiatica · Bacopa monnieri",
+          "phase": 3,
+          "compounds": "Asiaticosides (Centella) and bacosides (Bacopa).",
+          "mechanism": "Stimulate BDNF, neurogenesis and dendrogenesis; antioxidant protection of neuron mitochondria (Wong, Front Pharmacol 2019; Stough 2001).",
+          "indication": "Supporting plasticity and nourishment of neurons.",
+          "study": "Wong 2019; Stough, Psychopharmacology 2001."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "logic-table",
+      "title": "SELECTION LOGIC",
+      "subtitle": "Mechanism → agent → goal",
+      "intro": "Each agent targets a specific link of the autoimmune-inflammatory process. This is evidence-based logic, not a proven cure.",
+      "rows": [
+        {
+          "problem": "Th17 dominate over Treg",
+          "plant": "Vitamin D3",
+          "result": "Restoring immune balance"
+        },
+        {
+          "problem": "Active systemic inflammation",
+          "plant": "Omega-3",
+          "result": "Resolvins resolve inflammation"
+        },
+        {
+          "problem": "NF-κB switches on inflammatory genes",
+          "plant": "Curcumin",
+          "result": "Blocking NF-κB"
+        },
+        {
+          "problem": "Leukotrienes in the CNS",
+          "plant": "Boswellia",
+          "result": "Inhibiting 5-LOX"
+        },
+        {
+          "problem": "Weak neurotrophic support",
+          "plant": "Lion's Mane",
+          "result": "Stimulating NGF"
+        },
+        {
+          "problem": "Loss of neuroplasticity",
+          "plant": "Gotu Kola / Bacopa",
+          "result": "Stimulating BDNF"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "section-header",
+      "num": "04",
+      "badge": "HONEST SCIENCE",
+      "title": "Evidence base",
+      "subtitle": "What studies show — and where the limits of current knowledge lie."
+    },
+    {
+      "id": 16,
+      "type": "studies",
+      "title": "KEY STUDIES",
+      "subtitle": "What this review rests on",
+      "studies": [
+        {
+          "journal": "Neuron, 2000",
+          "finding": "Loss of orexin neurons",
+          "desc": "Thannickal et al. — patients lose over 90% of orexin neurons."
+        },
+        {
+          "journal": "Cell, 1998",
+          "finding": "Discovery of orexin",
+          "desc": "Sakurai et al. — description of orexin and its receptors."
+        },
+        {
+          "journal": "Am J Hum Genet, 2001",
+          "finding": "HLA genetics",
+          "desc": "Mignot et al. — HLA-DQ association with narcolepsy-cataplexy."
+        },
+        {
+          "journal": "Science, 2005",
+          "finding": "Hypothalamic neurogenesis",
+          "desc": "Kokoeva et al. — new neurons in the hypothalamus in response to BDNF."
+        },
+        {
+          "journal": "Front Immunol, 2019",
+          "finding": "Vitamin D & Th17/Treg",
+          "desc": "Carlberg — the immunomodulatory mechanism of vitamin D."
+        },
+        {
+          "journal": "Phytother Res, 2009",
+          "finding": "Lion's Mane & NGF",
+          "desc": "Mori et al. — cognitive improvement via NGF."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "evidence",
+      "title": "INTELLECTUAL HONESTY",
+      "subtitle": "What's proven, and what's still a hypothesis",
+      "strong": [
+        "Physical loss of orexin neurons (Neuron 2000)",
+        "Autoimmune nature and role of HLA-DQB1*06:02",
+        "Mechanisms of individual agents described in related diseases",
+        "Hypothalamic neurogenesis exists (Science 2005)"
+      ],
+      "limited": [
+        "No RCT has tested this protocol specifically in narcolepsy",
+        "Unknown whether the attack continues after symptom onset",
+        "Unknown whether neurogenesis offsets 90% neuron loss",
+        "Data exist for single agents, not for the combination"
+      ],
+      "position": "This is a scientific review of mechanisms and potential, not a treatment protocol. Natural agents do not replace diagnosis and therapy by a sleep specialist."
+    },
+    {
+      "id": 18,
+      "type": "section-header",
+      "num": "05",
+      "badge": "WITH CAUTION",
+      "title": "A possible approach",
+      "subtitle": "Three directions of support and the right sequence of actions — only together with a doctor."
+    },
+    {
+      "id": 19,
+      "type": "phases",
+      "title": "A POSSIBLE APPROACH",
+      "subtitle": "Three directions of support",
+      "phases": [
+        {
+          "num": 1,
+          "weeks": "Immunomodulation",
+          "title": "Balancing immunity",
+          "goal": "Restrain the autoimmune attack: support Treg, lower Th17, calm systemic inflammation.",
+          "plants": [
+            "Vitamin D3",
+            "Omega-3",
+            "Quercetin"
+          ]
+        },
+        {
+          "num": 2,
+          "weeks": "Anti-inflammatory on CNS",
+          "title": "Protecting neurons",
+          "goal": "Reduce the neuroinflammation that harms surviving orexin neurons.",
+          "plants": [
+            "Curcumin",
+            "Boswellia",
+            "Magnesium",
+            "PEA"
+          ]
+        },
+        {
+          "num": 3,
+          "weeks": "Neuroprotection",
+          "title": "Support & plasticity",
+          "goal": "Create a milieu for neuron survival: NGF, BDNF, mitochondrial energy.",
+          "plants": [
+            "Lion's Mane",
+            "Gotu Kola",
+            "Bacopa",
+            "NMN"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "schedule",
+      "title": "SEQUENCE OF ACTIONS",
+      "subtitle": "What to do if narcolepsy is suspected",
+      "note": "The most important thing is not self-treatment but proper diagnosis. Natural support may be considered only as an adjunct after consultation.",
+      "rows": [
+        {
+          "time": "Step 1",
+          "context": "See a doctor",
+          "items": ["Sleep specialist/neurologist — daytime sleepiness + cataplexy warrant evaluation, not supplements"]
+        },
+        {
+          "time": "Step 2",
+          "context": "Diagnosis",
+          "items": ["Polysomnography (PSG)", "Sleep Latency Test (MSLT)", "Orexin in CSF (if possible)"]
+        },
+        {
+          "time": "Step 3",
+          "context": "Core therapy",
+          "items": ["Doctor-prescribed treatment is the foundation; it must not be replaced by herbs"]
+        },
+        {
+          "time": "Then",
+          "context": "Natural support",
+          "items": ["Only after diagnosis", "Coordinate with doctor", "As an adjunct, not instead of therapy"]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "disclaimer",
+      "title": "IMPORTANT TO UNDERSTAND",
+      "subtitle": "A scientific review, not a treatment prescription",
+      "items": [
+        "This material is educational and does not replace consultation with a sleep specialist or neurologist.",
+        "Narcolepsy requires formal diagnosis (PSG, MSLT) and prescribed treatment.",
+        "No study has proven that nutraceuticals cure narcolepsy type 1.",
+        "Agents may affect immunity and interact with drugs — only with a doctor's approval.",
+        "Natural support is a possible adjunct, not a replacement for therapy.",
+        "For excessive sleepiness or cataplexy — see a doctor. Do not delay diagnosis."
+      ]
+    }
+  ]
+}

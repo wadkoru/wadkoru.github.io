@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Спрощений листок для дуже малих фавіконів -->
+  <g>
+    <!-- Стебло -->
+    <path d="M 50 88 Q 52 60 55 35 Q 56 22 55 12" 
+          stroke="#7C3AED" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    
+    <!-- Листки -->
+    <ellipse cx="38" cy="68" rx="14" ry="7" transform="rotate(-30 38 68)" fill="#7C3AED"/>
+    <ellipse cx="68" cy="55" rx="14" ry="7" transform="rotate(30 68 55)" fill="#8B5CF6"/>
+    
+    <ellipse cx="40" cy="48" rx="13" ry="7" transform="rotate(-35 40 48)" fill="#7C3AED"/>
+    <ellipse cx="66" cy="35" rx="13" ry="7" transform="rotate(35 66 35)" fill="#8B5CF6"/>
+    
+    <ellipse cx="55" cy="20" rx="7" ry="10" fill="#7C3AED"/>
+  </g>
+</svg>

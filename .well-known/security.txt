@@ -1,0 +1,5 @@
+Contact: mailto:wadkoru@gmail.com
+Expires: 2027-05-15T00:00:00.000Z
+Preferred-Languages: uk, en
+Policy: https://prostonature.store/legal/privacy
+Canonical: https://prostonature.store/.well-known/security.txt

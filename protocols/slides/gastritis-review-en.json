@@ -1,0 +1,251 @@
+{
+  "slug": "gastritis-review",
+  "lang": "en",
+  "title": "Gastritis: Natural Agents Review",
+  "totalSlides": 16,
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "eyebrow": "EVIDENCE-BASED PHYTOTHERAPY · GASTROENTEROLOGY",
+      "title": "Chronic Gastritis",
+      "subtitle": "Natural agents with evidence base — a scientific review. What research shows about herbal components in gastric mucosal inflammation.",
+      "tags": ["4 natural agents", "H. pylori", "Gastric mucosa", "Evidence base"]
+    },
+    {
+      "id": 2,
+      "type": "toc",
+      "title": "OVERVIEW STRUCTURE",
+      "subtitle": "What you will find in this document",
+      "sections": [
+        { "num": "01", "title": "What is Chronic Gastritis", "desc": "Forms, causes, diagnosis — why endoscopy is essential" },
+        { "num": "02", "title": "Natural Agents", "desc": "DGL, mastic, aloe, chamomile — mechanisms and research" },
+        { "num": "03", "title": "Key Research", "desc": "Specific citations: NEJM, Gut, Phytother Res" },
+        { "num": "04", "title": "Evidence Quality", "desc": "Where evidence is strong — and where it is still limited" },
+        { "num": "05", "title": "What to Do", "desc": "Step-by-step plan from symptoms to treatment" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "overview",
+      "title": "CHRONIC GASTRITIS",
+      "subtitle": "Chronic inflammation of the gastric mucosa — three main causes",
+      "intro": "Chronic gastritis is not simply 'stomach pain.' It is prolonged inflammation of the gastric mucosa. Morphological forms include superficial, atrophic, hypertrophic, and erosive. Each form requires precise diagnosis — endoscopy with biopsy.",
+      "columns": [
+        { "title": "H. pylori (60–80%)", "label": "Most common cause", "desc": "The bacterium produces urease → neutralizes acid around itself → survives → damages the mucosa. When H. pylori is detected — eradication therapy is mandatory." },
+        { "title": "Chemical irritation", "label": "Second most common type", "desc": "NSAIDs (aspirin, ibuprofen, diclofenac) suppress prostaglandins → reduce protective mucus. Also: alcohol, bile reflux, smoking." },
+        { "title": "Autoimmune", "label": "Less common but important", "desc": "Antibodies against parietal cells and intrinsic factor → atrophy → B12 deficiency. Associated with Hashimoto's thyroiditis and other autoimmune conditions." }
+      ],
+      "chain": ["Trigger (H. pylori / NSAIDs / autoimmune)", "→ Mucosal damage", "→ Inflammation", "→ Atrophy / erosions", "→ Potential complications"]
+    },
+    {
+      "id": 4,
+      "type": "section-header",
+      "num": "01",
+      "badge": "NATURAL SUPPORT",
+      "title": "Natural Agents in Gastritis",
+      "subtitle": "Four herbal components with scientific data — as adjuncts to standard treatment."
+    },
+    {
+      "id": 5,
+      "type": "plants",
+      "step": "NATURAL AGENTS · MUCOSAL PROTECTION",
+      "subtitle": "Cytoprotection and epithelial regeneration",
+      "plants": [
+        {
+          "name": "DGL Licorice",
+          "latin": "Glycyrrhiza glabra (deglycyrrhizinated)",
+          "phase": 1,
+          "compounds": "Liquiritin, isoliquiritigenin, glycycoumarin. Glycyrrhizin removed — eliminates blood pressure and fluid retention risk with long-term use.",
+          "mechanism": "Stimulates protective mucin secretion (Borrelli & Izzo 2000), activates prostaglandin E2 in the mucosa → accelerates epithelial cell migration → healing. Does not suppress acid secretion.",
+          "indication": "Gastritis, peptic ulcer, GERD, functional dyspepsia",
+          "study": "Morgan et al. (Gut, 1982) — classic comparison of DGL with cimetidine in peptic ulcer showed comparable efficacy. FORM: DGL only (not regular licorice root)."
+        },
+        {
+          "name": "Mastic Gum",
+          "latin": "Pistacia lentiscus",
+          "phase": 1,
+          "compounds": "Triterpenes: masticadienonic acid, oleanolic acid, isomasticadienonic acid. Resin from the Mediterranean mastic tree (Chios island, PDO-certified).",
+          "mechanism": "Direct bactericidal and bacteriostatic activity against H. pylori. Disrupts the bacterial cell membrane and blocks urease. Additional anti-inflammatory and cytoprotective effects.",
+          "indication": "H. pylori-associated gastritis, functional dyspepsia",
+          "study": "Huwez et al. (NEJM, 1998) — pilot study: mastic kills H. pylori in vitro and in vivo. Dabos et al. (J Ethnopharmacol, 2010) — functional dyspepsia RCT."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "plants",
+      "step": "NATURAL AGENTS · HEALING & ANTI-INFLAMMATORY",
+      "subtitle": "Mucosal regeneration and antimicrobial support",
+      "plants": [
+        {
+          "name": "Aloe Vera (inner leaf)",
+          "latin": "Aloe vera, inner leaf gel",
+          "phase": 1,
+          "compounds": "Acemannan (mucopolysaccharide). IMPORTANT: inner leaf gel only — without latex (the outer yellow fluid is a laxative).",
+          "mechanism": "Acemannan forms a protective film on the gastric mucosa, stimulates epithelial growth factors, modulates immune response. Anti-inflammatory properties.",
+          "indication": "Gastritis, gastric erosions, ulcerative colitis (best evidence)",
+          "study": "Langmead et al. (Aliment Pharmacol Ther, 2004) — RCT in ulcerative colitis. For gastritis — fewer clinical studies, but the mechanism is analogous."
+        },
+        {
+          "name": "Chamomile",
+          "latin": "Matricaria chamomilla",
+          "phase": 1,
+          "compounds": "Bisabolol, chamazulene (anti-inflammatory), apigenin (flavonoid), spasmolytic essential oils.",
+          "mechanism": "Potent anti-inflammatory action, spasmolytic effect on GI smooth muscle, moderate antimicrobial activity including against H. pylori (Shikov 2008). Reduces pain and discomfort.",
+          "indication": "Functional dyspepsia, gastritis, spastic pain, H. pylori",
+          "study": "Shikov et al. (Phytother Res, 2008) — antibacterial activity against H. pylori in vitro. Classically used for functional GI disorders."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "section-header",
+      "num": "02",
+      "badge": "HONEST SCIENCE",
+      "title": "Key Research",
+      "subtitle": "The studies behind this review — specific citations and what they actually prove."
+    },
+    {
+      "id": 8,
+      "type": "studies",
+      "title": "SCIENTIFIC BASIS",
+      "subtitle": "Research that shapes the evidence picture for gastritis",
+      "studies": [
+        {
+          "journal": "NEJM, 1998",
+          "finding": "Mastic kills H. pylori",
+          "desc": "Huwez et al. — pilot study that introduced mastic to modern gastroenterology. 99 mg mastic daily for 2 weeks — demonstrated antibacterial activity in vivo."
+        },
+        {
+          "journal": "Gut, 1982",
+          "finding": "DGL licorice in peptic ulcer",
+          "desc": "Morgan et al. — comparative study of DGL vs cimetidine (H2 blocker). Comparable efficacy in gastric ulcer healing. Excellent tolerability."
+        },
+        {
+          "journal": "Phytother Res, 2000",
+          "finding": "Plant mechanisms in peptic ulcer disease",
+          "desc": "Borrelli & Izzo — review of herbal components: licorice, aloe, mastic, chamomile. Molecular mechanisms of cytoprotection and regeneration are described."
+        },
+        {
+          "journal": "J Ethnopharmacol, 2010",
+          "finding": "Mastic in functional dyspepsia",
+          "desc": "Dabos et al. — RCT with mastic in functional dyspepsia. Some patients responded to treatment. Not as monotherapy for H. pylori, but as an adjunct."
+        },
+        {
+          "journal": "Phytother Res, 2008",
+          "finding": "Chamomile vs H. pylori in vitro",
+          "desc": "Shikov et al. — chamomile oil extract shows antibacterial activity against H. pylori. Clinical significance requires confirmation in RCTs."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "section-header",
+      "num": "03",
+      "badge": "HONEST ASSESSMENT",
+      "title": "Evidence Quality",
+      "subtitle": "Where reliable clinical data exist — and where evidence is still limited or mainly in vitro."
+    },
+    {
+      "id": 10,
+      "type": "evidence",
+      "title": "EVIDENCE BASE",
+      "subtitle": "What is confirmed vs what is still being studied",
+      "strong": [
+        "Mastic: antibacterial activity against H. pylori — confirmed in vitro and in pilot clinical studies (NEJM 1998)",
+        "DGL licorice: peptic ulcer healing — comparable efficacy to H2 blockers (Gut 1982)",
+        "Chamomile: anti-inflammatory and spasmolytic effects — well documented",
+        "Aloe: mucoprotective mechanism (acemannan) proven, positive RCT in ulcerative colitis"
+      ],
+      "limited": [
+        "Mastic: complete H. pylori eradication — not a primary agent, use as an adjunct to antibiotics",
+        "Aloe in gastritis: fewer clinical data than in ulcerative colitis",
+        "Chamomile: clinical data against H. pylori are in vitro, not in vivo",
+        "No herbal agent replaces eradication therapy in H. pylori-associated gastritis"
+      ],
+      "position": "H. pylori-positive gastritis requires eradication therapy. Natural agents are adjuncts for mucosal protection, symptom reduction, and supporting healing."
+    },
+    {
+      "id": 11,
+      "type": "logic-table",
+      "title": "PATHOGENESIS → PLANT → EFFECT",
+      "subtitle": "The logic of selection: each plant addresses a specific link in the chain",
+      "intro": "Gastritis is a chain: irritant → inflammation → mucosal damage → symptoms. Each plant closes a specific link.",
+      "rows": [
+        { "problem": "H. pylori survives under mucosa, causes inflammation", "plant": "Mastic Gum", "result": "Bactericidal → disrupts membrane and biofilm of H. pylori" },
+        { "problem": "Thin protective mucus layer, mucosal erosions", "plant": "DGL Licorice", "result": "↑ Mucin + PGE2 → restores the protective mucosal barrier" },
+        { "problem": "Inflammation, cell damage, impaired regeneration", "plant": "Aloe Vera", "result": "Acemannan → protective film + stimulates epithelial growth" },
+        { "problem": "Spasm, functional pain, antimicrobial support needed", "plant": "Chamomile", "result": "Bisabolol → ↓ inflammation; spasmolysis; moderate H. pylori activity" }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "section-header",
+      "num": "04",
+      "badge": "PRACTICAL STEPS",
+      "title": "What to Do When Gastritis is Suspected",
+      "subtitle": "Step-by-step plan: from symptoms to confirmed diagnosis and treatment."
+    },
+    {
+      "id": 13,
+      "type": "mechanism",
+      "step": "ACTION PLAN · STEP BY STEP",
+      "title": "From symptoms to accurate diagnosis",
+      "intro": "Chronic gastritis is not a self-diagnosis. Different forms (atrophic, H. pylori-associated, autoimmune) have different prognoses and require different treatments.",
+      "blocks": [
+        { "label": "1. Gastroenterologist or GP", "desc": "Describe symptoms: pain character, relation to meals, nausea, belching, weight loss. Get a referral for endoscopy." },
+        { "label": "2. EGD with biopsy — the gold standard", "desc": "Only histology gives the precise gastritis form. H. pylori testing is included in the protocol (breath test or biopsy)." },
+        { "label": "3. H. pylori eradication (if detected)", "desc": "Regimen: PPI + 2 antibiotics (clarithromycin + amoxicillin or metronidazole), 10–14 days. First-line efficacy — 70–90%. Natural agents as adjuncts." },
+        { "label": "4. Natural support alongside treatment", "desc": "DGL licorice and chamomile — during and after eradication. Aloe and mastic — discuss with your doctor. Follow-up endoscopy in 6–12 months." }
+      ],
+      "insight": "Atrophic gastritis requires monitoring of B12, iron, and regular endoscopies due to increased gastric cancer risk. In autoimmune gastritis — check parietal cell antibodies and thyroid function."
+    },
+    {
+      "id": 14,
+      "type": "mechanism",
+      "step": "DIET & LIFESTYLE",
+      "title": "What worsens vs what helps gastritis",
+      "intro": "Dietary habits and lifestyle have as much impact on the mucosa as pharmacological treatment. These recommendations are supported by clinical observation.",
+      "blocks": [
+        { "label": "Avoid NSAIDs without gastroprotection", "desc": "Aspirin, ibuprofen, diclofenac suppress PGE2 → reduce protective mucus. If NSAIDs are necessary — always add a PPI or DGL." },
+        { "label": "Stop smoking and alcohol", "desc": "Both directly damage the gastric mucosa and increase ulcer and cancer risk. Especially critical in H. pylori-associated gastritis." },
+        { "label": "Small frequent meals", "desc": "5–6 small meals per day reduces gastric load. Avoid foods that increase acidity: spicy, smoked, fried foods." },
+        { "label": "Stress management", "desc": "Chronic stress via the gut-brain axis raises acidity and reduces protective mucus. Relaxation techniques — clinically supported, not just general advice." }
+      ],
+      "insight": "Limit coffee and citrus during flares (increase acidity). After H. pylori eradication, probiotic support is recommended — lactobacilli reduce antibiotic-associated diarrhea risk."
+    },
+    {
+      "id": 15,
+      "type": "evidence",
+      "title": "SUMMARY",
+      "subtitle": "What actually changes the course of chronic gastritis",
+      "strong": [
+        "H. pylori eradication — the most effective intervention for H. pylori-associated gastritis (gastric cancer risk reduced by 35–40%)",
+        "Stopping NSAIDs or adding gastroprotection when they are necessary",
+        "Quitting smoking and alcohol",
+        "Regular endoscopies in atrophic gastritis"
+      ],
+      "limited": [
+        "Natural agents: adjuncts, not substitutes for standard treatment",
+        "Dietary restrictions — less evidence than commonly believed; focus on identifying individual triggers",
+        "Probiotics during eradication — beneficial for the microbiome, but do not replace antibiotics"
+      ],
+      "position": "Chronic gastritis is a serious condition requiring precise diagnosis. With appropriate treatment, most forms are well controlled. Natural support improves quality of life and accelerates healing."
+    },
+    {
+      "id": 16,
+      "type": "disclaimer",
+      "title": "IMPORTANT BEFORE STARTING",
+      "subtitle": "This material is a scientific review, not medical advice",
+      "items": [
+        "This material is for educational purposes only and does not replace a consultation with a qualified physician.",
+        "If gastritis is suspected — endoscopy with biopsy and H. pylori testing are mandatory.",
+        "In H. pylori-positive gastritis — eradication therapy is mandatory. Natural agents do not replace antibiotics.",
+        "Atrophic gastritis requires regular monitoring due to increased gastric cancer risk.",
+        "Before using any supplement — consult a gastroenterologist.",
+        "© ProstoNature — Evidence-Based Phytotherapy · prostonature.store"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Glycyrrhiza_uralensis_IMG_1086.jpg/1280px-Glycyrrhiza_uralensis_IMG_1086.jpg",
+    "author": "Michael Wolf (Webseite)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_uralensis_IMG_1086.jpg",
+    "width": 3500,
+    "height": 5250,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Glycyrrhiza_uralensis_-_Chelsea_Physic_Garden_-_DSC02839.jpg/1280px-Glycyrrhiza_uralensis_-_Chelsea_Physic_Garden_-_DSC02839.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_uralensis_-_Chelsea_Physic_Garden_-_DSC02839.jpg",
+    "width": 3295,
+    "height": 4965,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/HK_%E4%B8%AD%E8%97%A5%E6%9D%90_herb_from_%E6%BB%B7%E6%B0%B4%E6%B1%81%E7%94%A8%E6%96%99_shops_in_Queen%27s_Road_West_Sheung_Wan_December_2020_SS2_01.jpg/1280px-HK_%E4%B8%AD%E8%97%A5%E6%9D%90_herb_from_%E6%BB%B7%E6%B0%B4%E6%B1%81%E7%94%A8%E6%96%99_shops_in_Queen%27s_Road_West_Sheung_Wan_December_2020_SS2_01.jpg",
+    "author": "Pangou Zheam 783",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E8%97%A5%E6%9D%90_herb_from_%E6%BB%B7%E6%B0%B4%E6%B1%81%E7%94%A8%E6%96%99_shops_in_Queen%27s_Road_West_Sheung_Wan_December_2020_SS2_01.jpg",
+    "width": 3096,
+    "height": 4128,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Inner_Mongolia_Ulanqab_Liuyepianhong_licorice_slices.jpg/1280px-Inner_Mongolia_Ulanqab_Liuyepianhong_licorice_slices.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inner_Mongolia_Ulanqab_Liuyepianhong_licorice_slices.jpg",
+    "width": 3000,
+    "height": 3000,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Licorice_slices.jpg/1280px-Licorice_slices.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Licorice_slices.jpg",
+    "width": 3000,
+    "height": 3000,
+    "file": "photo-5.webp"
+  }
+]

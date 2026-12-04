@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mandragora_-_Papillio.jpg/1280px-Mandragora_-_Papillio.jpg",
+    "author": "Miltos Gikas",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandragora_-_Papillio.jpg",
+    "width": 3888,
+    "height": 2651,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Mandragora_autumnalis_003.jpg/1280px-Mandragora_autumnalis_003.jpg",
+    "author": "איתן פרמן",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandragora_autumnalis_003.jpg",
+    "width": 2023,
+    "height": 1936,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Mandragora_autumnalis_147453702.jpg/1280px-Mandragora_autumnalis_147453702.jpg",
+    "author": "Justus Müller-Kiefer",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandragora_autumnalis_147453702.jpg",
+    "width": 2048,
+    "height": 1536,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Mandragora_autumnalis_162398517.jpg/1280px-Mandragora_autumnalis_162398517.jpg",
+    "author": "Marc Riera",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandragora_autumnalis_162398517.jpg",
+    "width": 1536,
+    "height": 2048,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Mandragora_autumnalis_162398528.jpg/1280px-Mandragora_autumnalis_162398528.jpg",
+    "author": "Marc Riera",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandragora_autumnalis_162398528.jpg",
+    "width": 1536,
+    "height": 2048,
+    "file": "photo-5.webp"
+  }
+]

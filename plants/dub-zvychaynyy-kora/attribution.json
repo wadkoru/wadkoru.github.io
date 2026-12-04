@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Allee_Brunnenstra%C3%9Fe_%28Bad_Pyrmont%29.jpg/1280px-Allee_Brunnenstra%C3%9Fe_%28Bad_Pyrmont%29.jpg",
+    "author": "Gliwi",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Allee_Brunnenstra%C3%9Fe_(Bad_Pyrmont).jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Bobanov_hrast_u_Ni%C5%A1u_01.jpg/1280px-Bobanov_hrast_u_Ni%C5%A1u_01.jpg",
+    "author": "Nikolina Šepić",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobanov_hrast_u_Ni%C5%A1u_01.jpg",
+    "width": 3060,
+    "height": 4080,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Bobanov_hrast_u_Ni%C5%A1u_02.jpg/1280px-Bobanov_hrast_u_Ni%C5%A1u_02.jpg",
+    "author": "Nikolina Šepić",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobanov_hrast_u_Ni%C5%A1u_02.jpg",
+    "width": 3060,
+    "height": 4080,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Bobanov_hrast_u_Ni%C5%A1u_03.jpg/1280px-Bobanov_hrast_u_Ni%C5%A1u_03.jpg",
+    "author": "Nikolina Šepić",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobanov_hrast_u_Ni%C5%A1u_03.jpg",
+    "width": 4080,
+    "height": 3060,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Bobanov_hrast_u_Ni%C5%A1u_04.jpg/1280px-Bobanov_hrast_u_Ni%C5%A1u_04.jpg",
+    "author": "Nikolina Šepić",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobanov_hrast_u_Ni%C5%A1u_04.jpg",
+    "width": 4080,
+    "height": 3060,
+    "file": "photo-5.webp"
+  }
+]

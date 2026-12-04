@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2015-11_-_Terril_Sainte-Pauline_-_22.JPG/1280px-2015-11_-_Terril_Sainte-Pauline_-_22.JPG",
+    "author": "A.BourgeoisP",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2015-11_-_Terril_Sainte-Pauline_-_22.JPG",
+    "width": 6000,
+    "height": 4000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Broget_l%C3%A6derporesvamp_2026.jpg/1280px-Broget_l%C3%A6derporesvamp_2026.jpg",
+    "author": "Hjart",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Broget_l%C3%A6derporesvamp_2026.jpg",
+    "width": 4928,
+    "height": 3264,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Cola_de_pavo_%28Trametes_versicolor%29.jpg/1280px-Cola_de_pavo_%28Trametes_versicolor%29.jpg",
+    "author": "Ailinne",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cola_de_pavo_(Trametes_versicolor).jpg",
+    "width": 3456,
+    "height": 4608,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cemjata%2C_tr%C3%BAdnikovec_pestr%C3%BD._Pre%C5%A1ov_25_Slovakia_5.jpg/1280px-Cemjata%2C_tr%C3%BAdnikovec_pestr%C3%BD._Pre%C5%A1ov_25_Slovakia_5.jpg",
+    "author": "Jozef Kotulič",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cemjata,_tr%C3%BAdnikovec_pestr%C3%BD._Pre%C5%A1ov_25_Slovakia_5.jpg",
+    "width": 3184,
+    "height": 4800,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/2026-04-06_Z5-4600E_Achim-Lammerts_Eristalis-pertinax_Trametes-versicolor.jpg/1280px-2026-04-06_Z5-4600E_Achim-Lammerts_Eristalis-pertinax_Trametes-versicolor.jpg",
+    "author": "Achim Lammerts (Syntaxys)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2026-04-06_Z5-4600E_Achim-Lammerts_Eristalis-pertinax_Trametes-versicolor.jpg",
+    "width": 3700,
+    "height": 3700,
+    "file": "photo-5.webp"
+  }
+]

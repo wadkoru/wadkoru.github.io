@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Flora_della_Sardegna_128_%281%29.JPG/1280px-Flora_della_Sardegna_128_%281%29.JPG",
+    "author": "Gianni Careddu",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flora_della_Sardegna_128_(1).JPG",
+    "width": 5184,
+    "height": 3456,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Flora_della_Sardegna_128_%282%29.JPG/1280px-Flora_della_Sardegna_128_%282%29.JPG",
+    "author": "Gianni Careddu",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flora_della_Sardegna_128_(2).JPG",
+    "width": 5184,
+    "height": 3456,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Dornige_Hauchechel_Roscheiderhof_H3a.jpg/1280px-Dornige_Hauchechel_Roscheiderhof_H3a.jpg",
+    "author": "Helge Klaus Rieder",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dornige_Hauchechel_Roscheiderhof_H3a.jpg",
+    "width": 3448,
+    "height": 4592,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Nationales_Naturerbe_Aschaffenburg_2019-06-21s.jpg/1280px-Nationales_Naturerbe_Aschaffenburg_2019-06-21s.jpg",
+    "author": "Maulaff",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nationales_Naturerbe_Aschaffenburg_2019-06-21s.jpg",
+    "width": 3035,
+    "height": 4942,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Lemgo_-_2014-08-16_-_NSG_Biesterberg_%2803%29.JPG/1280px-Lemgo_-_2014-08-16_-_NSG_Biesterberg_%2803%29.JPG",
+    "author": "Tsungam",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemgo_-_2014-08-16_-_NSG_Biesterberg_(03).JPG",
+    "width": 3072,
+    "height": 4608,
+    "file": "photo-5.webp"
+  }
+]

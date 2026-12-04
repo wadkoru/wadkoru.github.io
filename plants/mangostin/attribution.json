@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Fresh_mangosteen_fruit.jpg/1280px-Fresh_mangosteen_fruit.jpg",
+    "author": "Zulf",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_mangosteen_fruit.jpg",
+    "width": 8000,
+    "height": 6000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Carcinia_mangostiana-1-JNTBGRI-palode-kerala-India.jpg/1280px-Carcinia_mangostiana-1-JNTBGRI-palode-kerala-India.jpg",
+    "author": "Yercaud-elango",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carcinia_mangostiana-1-JNTBGRI-palode-kerala-India.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Carcinia_mangostiana-2-JNTBGRI-palode-kerala-India.jpg/1280px-Carcinia_mangostiana-2-JNTBGRI-palode-kerala-India.jpg",
+    "author": "Yercaud-elango",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carcinia_mangostiana-2-JNTBGRI-palode-kerala-India.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Garcinia_mangostana_%28Mangosteen%29_leaves_in_RDA%2C_Bogra_01.jpg/1280px-Garcinia_mangostana_%28Mangosteen%29_leaves_in_RDA%2C_Bogra_01.jpg",
+    "author": "Afifa Afrin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garcinia_mangostana_(Mangosteen)_leaves_in_RDA,_Bogra_01.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Garcinia_mangostana_%28Mangosteen%29_leaves_in_RDA%2C_Bogra_02.jpg/1280px-Garcinia_mangostana_%28Mangosteen%29_leaves_in_RDA%2C_Bogra_02.jpg",
+    "author": "Afifa Afrin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garcinia_mangostana_(Mangosteen)_leaves_in_RDA,_Bogra_02.jpg",
+    "width": 4608,
+    "height": 3456,
+    "file": "photo-5.webp"
+  }
+]

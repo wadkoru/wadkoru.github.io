@@ -1,0 +1,241 @@
+{
+  "slug": "gerd-review",
+  "lang": "en",
+  "title": "GERD: Natural Agents Review",
+  "totalSlides": 16,
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "eyebrow": "EVIDENCE-BASED PHYTOTHERAPY · GASTROENTEROLOGY",
+      "title": "GERD",
+      "subtitle": "Gastroesophageal Reflux Disease: natural agents with evidence base. Why GERD is more than just heartburn — and what the research actually shows.",
+      "tags": ["4 natural agents", "Lifestyle factors", "Evidence base", "Does not replace PPIs"]
+    },
+    {
+      "id": 2,
+      "type": "toc",
+      "title": "OVERVIEW STRUCTURE",
+      "subtitle": "What you will find in this document",
+      "sections": [
+        { "num": "01", "title": "What is GERD", "desc": "Mechanism, prevalence, complications — why this is serious" },
+        { "num": "02", "title": "Natural Agents", "desc": "4 components with evidence base: mechanism and research" },
+        { "num": "03", "title": "Key Research", "desc": "Specific citations — what they actually prove" },
+        { "num": "04", "title": "Honest Evidence Assessment", "desc": "What is well-supported vs where evidence is still limited" },
+        { "num": "05", "title": "Lifestyle & Action Steps", "desc": "More effective than any supplement — proven interventions" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "overview",
+      "title": "WHAT IS GERD",
+      "subtitle": "Chronic reflux of gastric contents into the esophagus",
+      "intro": "GERD is not simply 'heartburn after a spicy meal.' It is a chronic condition with potential serious complications: erosive esophagitis, strictures, Barrett's esophagus (a precancerous condition). Prevalence: 15–25% of adults in developed countries.",
+      "columns": [
+        { "title": "Mechanism", "label": "Insufficient lower esophageal sphincter (LES)", "desc": "The LES fails to close completely → acid, pepsin, and sometimes bile reflux into the esophagus. Unlike the stomach, the esophagus lacks a protective mucus layer." },
+        { "title": "Triggers", "label": "What weakens the LES", "desc": "Smoking, alcohol, coffee, chocolate, mint, obesity, lying down after meals, tight clothing, certain medications (nitrates, calcium channel blockers)." },
+        { "title": "Complications", "label": "Why treatment is essential", "desc": "Erosive esophagitis → scarring and strictures. Barrett's esophagus — metaplasia → risk of esophageal adenocarcinoma. Upper endoscopy (EGD) is mandatory." }
+      ],
+      "chain": ["Weak LES", "→ Acid reflux", "→ Epithelial irritation", "→ Inflammation / erosions", "→ Complications"]
+    },
+    {
+      "id": 4,
+      "type": "section-header",
+      "num": "01",
+      "badge": "NATURAL SUPPORT",
+      "title": "Natural Agents in GERD",
+      "subtitle": "Four components with scientific data — as adjuncts to primary treatment, not as replacements for proton pump inhibitors."
+    },
+    {
+      "id": 5,
+      "type": "plants",
+      "step": "NATURAL AGENTS · MUCOSAL PROTECTION",
+      "subtitle": "Protecting the esophageal epithelium",
+      "plants": [
+        {
+          "name": "DGL Licorice",
+          "latin": "Glycyrrhiza glabra (deglycyrrhizinated)",
+          "phase": 1,
+          "compounds": "Liquiritin, isoliquiritigenin, glycycoumarin (glycyrrhizin removed — eliminates blood pressure risk with long-term use).",
+          "mechanism": "Stimulates protective mucin production in the esophagus and stomach. Activates prostaglandin E2 — enhances epithelial healing. Does not reduce acid — acts on defense, not aggression.",
+          "indication": "GERD, reflux esophagitis, functional dyspepsia",
+          "study": "Morgan 1982 (Gut) — DGL comparable to cimetidine in peptic ulcer healing. Borrelli 2000 (Phytother Res) — mechanism review."
+        },
+        {
+          "name": "Aloe Vera (inner leaf)",
+          "latin": "Aloe vera, inner leaf gel",
+          "phase": 1,
+          "compounds": "Acemannan (polysaccharide), aloesin, anthraquinone glycosides absent in inner leaf form.",
+          "mechanism": "Acemannan forms a protective film on the esophageal mucosa, stimulates epithelial growth factors, modulates the inflammatory response. Accelerates regeneration.",
+          "indication": "GERD, reflux esophagitis, functional dyspepsia",
+          "study": "Panahi et al. (J Tradit Chin Med, 2015) — RCT: aloe syrup had comparable efficacy to omeprazole and ranitidine in reducing GERD symptoms."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "plants",
+      "step": "NATURAL AGENTS · CYTOPROTECTION",
+      "subtitle": "Mechanical protection and motility",
+      "plants": [
+        {
+          "name": "Slippery Elm",
+          "latin": "Ulmus rubra",
+          "phase": 1,
+          "compounds": "Mucilage — polysaccharide complex that forms a gel-like mass on contact with water.",
+          "mechanism": "On contact with water or gastric contents, forms a protective gel-like film coating the esophageal and gastric mucosa. Purely mechanical cytoprotection — no effect on pH or hormones.",
+          "indication": "GERD, esophageal irritation, functional dyspepsia",
+          "study": "Traditional use with long history. Modern clinical data are limited, but the mechanism is straightforward. IMPORTANT: take separately from medications (1–2 hours) — mucilage may reduce drug absorption."
+        },
+        {
+          "name": "Sugar-free chewing gum",
+          "latin": "Sugar-free chewing gum",
+          "phase": 1,
+          "compounds": "Not a 'natural remedy' in the phytotherapeutic sense, but the mechanism is proven. Included due to clinical data.",
+          "mechanism": "Increases salivation — saliva neutralizes acid in the esophagus. Accelerates esophageal acid clearance (clearance time reduced 2–3-fold).",
+          "indication": "GERD — as an adjunct after meals",
+          "study": "Moazzez et al. (J Dent Res, 2005) — RCT: chewing gum for 30 minutes after meals significantly reduced esophageal acidity. Avoid mint flavor — mint may relax the LES."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "section-header",
+      "num": "02",
+      "badge": "HONEST SCIENCE",
+      "title": "Key Research",
+      "subtitle": "The studies behind this review — specific citations and what they actually prove."
+    },
+    {
+      "id": 8,
+      "type": "studies",
+      "title": "SCIENTIFIC BASIS",
+      "subtitle": "Research that shapes the evidence picture",
+      "studies": [
+        {
+          "journal": "J Tradit Chin Med, 2015",
+          "finding": "Aloe syrup in GERD — RCT",
+          "desc": "Panahi et al. — 79 GERD patients. Aloe was compared to omeprazole and ranitidine. Aloe syrup was well tolerated and significantly reduced heartburn, regurgitation, nausea, and belching."
+        },
+        {
+          "journal": "J Dent Res, 2005",
+          "finding": "Chewing gum accelerates esophageal clearance",
+          "desc": "Moazzez et al. — pH monitoring study. Chewing gum after meals significantly accelerated acid neutralization in the esophagus compared to controls."
+        },
+        {
+          "journal": "Gut, 1982",
+          "finding": "DGL licorice in peptic ulcer healing",
+          "desc": "Morgan et al. — classic comparison of DGL with cimetidine in gastric ulcer treatment showed comparable efficacy. Excellent tolerability."
+        },
+        {
+          "journal": "Am J Gastroenterol, 2013",
+          "finding": "Clinical guidelines for GERD management",
+          "desc": "Katz et al. (ACG Guidelines) — lifestyle modification is an integral part of GERD treatment. Some lifestyle interventions have evidence level A and B."
+        },
+        {
+          "journal": "Arch Intern Med, 2006",
+          "finding": "Effectiveness of lifestyle interventions in GERD",
+          "desc": "Kaltenbach et al. — systematic review of lifestyle interventions. Elevating the head of the bed and weight loss have the strongest evidence among all non-pharmacological approaches."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "section-header",
+      "num": "03",
+      "badge": "HONEST ASSESSMENT",
+      "title": "Evidence Quality",
+      "subtitle": "What is reliably confirmed, and where evidence is still limited or preliminary."
+    },
+    {
+      "id": 10,
+      "type": "evidence",
+      "title": "EVIDENCE BASE",
+      "subtitle": "Strong vs limited evidence in GERD",
+      "strong": [
+        "Aloe: Panahi 2015 RCT — comparable efficacy to PPIs in symptom reduction",
+        "Chewing gum: objective pH monitoring confirmed both mechanism and effect",
+        "Lifestyle interventions (bed elevation, weight loss): evidence level B–A",
+        "DGL: indirect data from peptic ulcer studies plus a well-understood mechanism"
+      ],
+      "limited": [
+        "Slippery elm: limited modern clinical data, though the mechanism is logical",
+        "None of these agents replace PPIs in erosive esophagitis or Barrett's esophagus",
+        "Most studies have small sample sizes and are not large multicenter RCTs",
+        "Effect on structural changes (erosion healing) has not been demonstrated with herbal agents"
+      ],
+      "position": "GERD requires baseline treatment (PPIs for 4–8 weeks in erosive disease). Natural agents are adjuncts to improve quality of life and prevent relapse."
+    },
+    {
+      "id": 11,
+      "type": "section-header",
+      "num": "04",
+      "badge": "CRITICALLY IMPORTANT",
+      "title": "Lifestyle in GERD",
+      "subtitle": "Evidence-based medicine clearly shows: lifestyle modification is more effective than any natural supplement. These are not 'general tips' — they are supported by research."
+    },
+    {
+      "id": 12,
+      "type": "mechanism",
+      "step": "LIFESTYLE · PROVEN METHODS",
+      "title": "6 evidence-based interventions",
+      "intro": "Each of these points is supported by research and has a real impact on the frequency and severity of GERD symptoms. More impactful than any natural remedy.",
+      "blocks": [
+        { "label": "No eating within 3 hours of bedtime", "desc": "In a horizontal position, reflux worsens dramatically. Lying down immediately after eating essentially opens the LES." },
+        { "label": "Elevate the head of bed 15–20 cm", "desc": "Not extra pillows (adds neck strain) — physically raise the bed frame. Gravity keeps stomach contents below the esophagus." },
+        { "label": "Normalize body weight", "desc": "Every extra kilogram increases intra-abdominal pressure → worsens reflux. At BMI >25, GERD risk increases proportionally." },
+        { "label": "Quit smoking", "desc": "Nicotine reduces LES tone via neurohormonal mechanism. Smoking is an independent risk factor for both GERD and its complications." }
+      ],
+      "insight": "Avoid triggers: spicy food, coffee, chocolate, citrus, tomatoes, mint, alcohol, carbonated drinks. Tight clothing at the waist → increased intra-abdominal pressure."
+    },
+    {
+      "id": 13,
+      "type": "section-header",
+      "num": "05",
+      "badge": "PRACTICAL STEPS",
+      "title": "What to Do with GERD Symptoms",
+      "subtitle": "A step-by-step plan from symptoms to diagnosis and treatment."
+    },
+    {
+      "id": 14,
+      "type": "mechanism",
+      "step": "ACTION PLAN · STEP BY STEP",
+      "title": "From symptoms to confirmed diagnosis",
+      "intro": "The correct sequence of actions when GERD is suspected or confirmed. Don't start with 'I'll try aloe' — start with diagnosis.",
+      "blocks": [
+        { "label": "1. Gastroenterologist or GP", "desc": "Describe symptoms, duration, triggers. Get a referral for testing." },
+        { "label": "2. Upper endoscopy is mandatory", "desc": "Confirm or rule out erosive changes. If Barrett's esophagus is suspected — biopsy is required! This is the only way to exclude a precancerous condition." },
+        { "label": "3. Primary treatment — PPIs", "desc": "For erosive GERD — PPIs for 4–8 weeks. This is the baseline therapy. Natural agents are only adjuncts, not replacements." },
+        { "label": "4. Lifestyle + natural support", "desc": "Alongside primary treatment — lifestyle modification. Natural agents (aloe, DGL) can be added after consulting your doctor." }
+      ],
+      "insight": "Red flags — see a doctor IMMEDIATELY: difficulty swallowing, pain on swallowing, unintended weight loss, blood in vomit or black stools, unexplained anemia. These may signal complications."
+    },
+    {
+      "id": 15,
+      "type": "logic-table",
+      "title": "NATURAL AGENT → MECHANISM → EFFECT",
+      "subtitle": "Quick reference for clinical decision-making",
+      "intro": "Each agent addresses a specific link in the GERD pathogenesis chain. They are complementary — they can be combined.",
+      "rows": [
+        { "problem": "Thin protective mucus layer in the esophagus", "plant": "DGL Licorice", "result": "Increases mucin and prostaglandin E2 production → healing" },
+        { "problem": "Direct acid irritation of the epithelium", "plant": "Aloe Vera", "result": "Acemannan → protective film + accelerated regeneration" },
+        { "problem": "Acid contact with unprotected epithelium", "plant": "Slippery Elm", "result": "Gel barrier — mechanical protection between acid and mucosa" },
+        { "problem": "Slow acid clearance from the esophagus", "plant": "Chewing Gum", "result": "↑ salivation → neutralization + 2–3× faster clearance" }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "disclaimer",
+      "title": "IMPORTANT BEFORE STARTING",
+      "subtitle": "This material is a scientific review, not medical advice",
+      "items": [
+        "This material is for educational purposes only and does not replace a consultation with a qualified physician.",
+        "GERD requires upper endoscopy (EGD) to rule out erosive changes and Barrett's esophagus.",
+        "Natural agents may be used as adjuncts to primary treatment (PPIs) — not as substitutes.",
+        "Before using any supplement, consult a gastroenterologist — especially with comorbidities, pregnancy, or concurrent medications.",
+        "Plant-drug interactions exist: DGL may affect medications for cardiovascular conditions. Always discuss with your doctor.",
+        "© ProstoNature — Evidence-Based Phytotherapy · prostonature.store"
+      ]
+    }
+  ]
+}

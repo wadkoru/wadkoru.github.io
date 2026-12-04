@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Rosa_gallica_enfoque_28-10-2010_ParqueGassetCiudadReal.jpg/1280px-Rosa_gallica_enfoque_28-10-2010_ParqueGassetCiudadReal.jpg",
+    "author": "Javier martin",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_gallica_enfoque_28-10-2010_ParqueGassetCiudadReal.jpg",
+    "width": 4288,
+    "height": 3216,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Rosa_gallica_sl1.jpg/1280px-Rosa_gallica_sl1.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_gallica_sl1.jpg",
+    "width": 3096,
+    "height": 4128,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rosa_gallica_sl10.jpg/1280px-Rosa_gallica_sl10.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_gallica_sl10.jpg",
+    "width": 3096,
+    "height": 4128,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Rosa_gallica_sl100.jpg/1280px-Rosa_gallica_sl100.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_gallica_sl100.jpg",
+    "width": 3096,
+    "height": 4128,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Rosa_gallica_sl102.jpg/1280px-Rosa_gallica_sl102.jpg",
+    "author": "Stefan.lefnaer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_gallica_sl102.jpg",
+    "width": 4128,
+    "height": 3096,
+    "file": "photo-5.webp"
+  }
+]

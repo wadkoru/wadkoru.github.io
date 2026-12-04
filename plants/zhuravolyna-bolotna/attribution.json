@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Cranberry_or_the_devil%3F.jpg/1280px-Cranberry_or_the_devil%3F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Agnes Unt",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cranberry_or_the_devil%3F.jpg",
+    "width": 16000,
+    "height": 12000,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Vaccinium_oxycoccos_kz08.jpg/1280px-Vaccinium_oxycoccos_kz08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaccinium_oxycoccos_kz08.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Vaccinium_oxycoccos_kz09.jpg/1280px-Vaccinium_oxycoccos_kz09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaccinium_oxycoccos_kz09.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vaccinium_oxycoccos_kz11.jpg/1280px-Vaccinium_oxycoccos_kz11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaccinium_oxycoccos_kz11.jpg",
+    "width": 6000,
+    "height": 4000,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Vaccinium_oxycoccos_kz10.jpg/1280px-Vaccinium_oxycoccos_kz10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaccinium_oxycoccos_kz10.jpg",
+    "width": 5463,
+    "height": 3641,
+    "file": "photo-5.webp"
+  }
+]

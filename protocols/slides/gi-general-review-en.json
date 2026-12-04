@@ -1,0 +1,271 @@
+{
+  "slug": "gi-general-review",
+  "lang": "en",
+  "title": "GI Tract: Natural Agents Overview",
+  "totalSlides": 16,
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "eyebrow": "EVIDENCE-BASED PHYTOTHERAPY · GASTROENTEROLOGY",
+      "title": "Gastrointestinal Tract",
+      "subtitle": "Four classes of natural agents with an evidence base: mucosal protection, antimicrobial action, regeneration, detoxification. Complete scientific review.",
+      "tags": ["8 natural agents", "4 action classes", "H. pylori", "Mucosal barrier"]
+    },
+    {
+      "id": 2,
+      "type": "toc",
+      "title": "OVERVIEW STRUCTURE",
+      "subtitle": "What you will find in this document",
+      "sections": [
+        { "num": "01", "title": "GI Mucosal Barrier", "desc": "Why protecting the mucosal barrier is the key to understanding most GI conditions" },
+        { "num": "02", "title": "Class 1: Cytoprotection", "desc": "DGL licorice, aloe — protecting and restoring the mucosal lining" },
+        { "num": "03", "title": "Class 2: Antimicrobials", "desc": "Mastic, chamomile — action against H. pylori and functional conditions" },
+        { "num": "04", "title": "Classes 3–4: Regeneration", "desc": "Silymarin, gymnema, sea buckthorn, triphala — liver, pancreas, microbiome support" },
+        { "num": "05", "title": "5R Protocol", "desc": "Integrative approach: 5 steps from trigger removal to restoring balance" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "overview",
+      "title": "GI MUCOSA: THE FOUNDATION",
+      "subtitle": "Four layers of the protective barrier — and what happens when they are disrupted",
+      "intro": "Most inflammatory and ulcerative GI conditions have disruption of the mucosal protective barrier at their root. Gastritis, GERD, functional dyspepsia, IBS, pancreatitis — different manifestations of the same mechanism: the barrier weakened, an irritant or pathogen penetrated, inflammation ensued.",
+      "columns": [
+        { "title": "4 barrier layers", "label": "From outer to inner", "desc": "1. Mucus layer (mucins) — physical barrier. 2. Epithelium with tight junctions. 3. Immune layer (GALT — gut-associated lymphoid tissue). 4. Microbiome — beneficial bacteria competing with pathogens." },
+        { "title": "4 mechanisms of action", "label": "How natural agents affect the barrier", "desc": "Cytoprotection — protecting epithelial cells from damage. Stimulating mucus production — strengthening the mucin layer. Antimicrobial action — suppressing H. pylori. Anti-inflammatory action — NF-κB, COX-2, cytokine modulation." },
+        { "title": "When to see a doctor", "label": "Natural agents supplement, not replace", "desc": "With peptic ulcer, erosive gastritis, detected H. pylori, pancreatitis — diagnosis and primary treatment come first. Natural support is discussed with a gastroenterologist." }
+      ],
+      "chain": ["Trigger (H. pylori / acid / NSAIDs / stress)", "→ Barrier disruption", "→ Inflammation", "→ Erosions / ulcers", "→ Chronic conditions / complications"]
+    },
+    {
+      "id": 4,
+      "type": "section-header",
+      "num": "01",
+      "badge": "CLASS 1: CYTOPROTECTION",
+      "title": "Mucosal Protectors",
+      "subtitle": "DGL licorice and aloe — two of the most studied natural cytoprotectors for the stomach and esophagus."
+    },
+    {
+      "id": 5,
+      "type": "plants",
+      "step": "CLASS 1 · CYTOPROTECTION AND MUCUS STIMULATION",
+      "subtitle": "Protection and restoration of the epithelial layer",
+      "plants": [
+        {
+          "name": "DGL Licorice",
+          "latin": "Glycyrrhiza glabra (deglycyrrhizinated)",
+          "phase": 1,
+          "compounds": "Liquiritin, isoliquiritin, chalcones. Glycyrrhizin removed — eliminates the risk of hypertension and fluid retention with long-term use.",
+          "mechanism": "Stimulates mucin secretion and prostaglandin E2 in the mucosa (Borrelli & Izzo, Phytother Res, 2000). Accelerates epithelial cell migration → healing. Does not suppress acid — acts on defense, not aggression.",
+          "indication": "GERD, gastritis, peptic ulcer disease, functional dyspepsia",
+          "study": "Morgan et al. (Gut, 1982) — DGL comparable to cimetidine in peptic ulcer. Borrelli & Izzo (2000) — review of cytoprotection mechanisms."
+        },
+        {
+          "name": "Aloe (inner leaf gel)",
+          "latin": "Aloe vera, inner leaf gel",
+          "phase": 1,
+          "compounds": "Acemannan (polysaccharide). IMPORTANT: inner leaf only — no latex (the yellow fluid in the outer layer is a laxative containing anthraquinones).",
+          "mechanism": "Acemannan forms a protective film on the mucosa, stimulates epithelial growth factors, modulates immune response. Anti-inflammatory properties.",
+          "indication": "GERD, gastritis, ulcerative colitis (best evidence), functional dyspepsia",
+          "study": "Langmead et al. (Aliment Pharmacol Ther, 2004) — RCT in ulcerative colitis: reduced inflammation. Panahi et al. (2015) — aloe comparable to omeprazole in GERD."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "section-header",
+      "num": "02",
+      "badge": "CLASS 2: ANTIMICROBIALS",
+      "title": "Natural Agents Against H. pylori",
+      "subtitle": "Mastic and chamomile — different mechanisms, shared goal: controlling H. pylori and functional disorders."
+    },
+    {
+      "id": 7,
+      "type": "plants",
+      "step": "CLASS 2 · ANTIMICROBIAL ACTION",
+      "subtitle": "Activity against H. pylori and spastic GI conditions",
+      "plants": [
+        {
+          "name": "Mastic Gum",
+          "latin": "Pistacia lentiscus — mastic gum",
+          "phase": 1,
+          "compounds": "Masticadienonic acid, oleanolic acid, isomasticadienonic acid (triterpenes). Authentic mastic — only from Chios island, PDO-certified. Many products on the market are counterfeits.",
+          "mechanism": "Direct bactericidal and bacteriostatic activity against H. pylori. Disrupts bacterial cell membrane, blocks urease. Additional anti-inflammatory and cytoprotective effect.",
+          "indication": "H. pylori-associated gastritis, functional dyspepsia — as adjunct",
+          "study": "Huwez et al. (NEJM, 1998) — 1 g/day, 14 days: significant H. pylori reduction. Dabos et al. (J Ethnopharmacol, 2010) — RCT in functional dyspepsia."
+        },
+        {
+          "name": "Chamomile",
+          "latin": "Matricaria chamomilla",
+          "phase": 1,
+          "compounds": "Bisabolol (anti-inflammatory), chamazulene, apigenin (flavonoid), spasmolytic essential oils.",
+          "mechanism": "Strong anti-inflammatory action, spasmolytic effect on GI smooth muscle, moderate antimicrobial activity including against H. pylori (Shikov 2008). Reduces pain and discomfort.",
+          "indication": "Functional dyspepsia, gastritis, IBS, spastic colitis, H. pylori (adjunct)",
+          "study": "Shikov et al. (Phytother Res, 2008) — antibacterial activity against H. pylori in vitro. Classic use for functional GI disorders."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "section-header",
+      "num": "03",
+      "badge": "CLASS 3: REGENERATION",
+      "title": "Liver, Pancreas, and Microbiome Support",
+      "subtitle": "Silymarin, gymnema, sea buckthorn, triphala — for recovery and support of systems involved in chronic GI conditions."
+    },
+    {
+      "id": 9,
+      "type": "plants",
+      "step": "CLASS 3 · HEPATOPROTECTION AND METABOLISM",
+      "subtitle": "Silymarin and gymnema — liver protection and pancreatic function support",
+      "plants": [
+        {
+          "name": "Silymarin (Milk Thistle)",
+          "latin": "Silybum marianum — silymarin",
+          "phase": 1,
+          "compounds": "Flavonolignans: silybin (main active component), silychristin, silydianin. Standardized extract 70–80% silymarin.",
+          "mechanism": "Stabilizes hepatocyte membranes, increases glutathione synthesis (liver's main antioxidant), stimulates regeneration. NF-κB and leukotriene blockade — anti-inflammatory. Potentially antifibrotic.",
+          "indication": "Liver disease, drug-induced liver injury, chronic pancreatitis — adjunct",
+          "study": "Saller et al. (Drugs, 2001) — meta-analysis of 30 clinical studies: hepatoprotective and anti-inflammatory effect confirmed. Excellent safety profile."
+        },
+        {
+          "name": "Gymnema",
+          "latin": "Gymnema sylvestre",
+          "phase": 1,
+          "compounds": "Gymnemic acids (gymnemasaponins I–VII). Acts on pancreatic β-cells and taste receptors (blocks sweet taste perception).",
+          "mechanism": "Stimulates PDX-1 — transcription factor critical for β-cell function. Increases insulin secretion. Reduces intestinal glucose absorption. In type 3c DM — supports residual pancreatic function.",
+          "indication": "Type 2 DM, pancreatogenic DM (type 3c), metabolic syndrome",
+          "study": "Persaud et al. (J Endocrinol, 1999) — direct stimulation of insulin secretion by β-cells. Shanmugasundaram et al. (J Ethnopharmacol, 1990) — HbA1c reduction in RCT."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "plants",
+      "step": "CLASSES 3–4 · MUCOSAL REGENERATION AND MICROBIOME",
+      "subtitle": "Sea buckthorn and triphala — mucosal regeneration and gut microbiome support",
+      "plants": [
+        {
+          "name": "Sea Buckthorn (seed oil)",
+          "latin": "Hippophae rhamnoides — seed oil",
+          "phase": 1,
+          "compounds": "Omega-7 (palmitoleic acid) — a rare fatty acid important for mucosal regeneration. Carotenoids, vitamin E, flavonoids. Seed oil differs from berry oil in composition.",
+          "mechanism": "Stimulates epithelial regeneration in mucosal membranes — stomach, esophagus, intestines. Anti-inflammatory and antioxidant action. Particularly effective in atrophic conditions (atrophic gastritis, mucosal atrophy).",
+          "indication": "Atrophic gastritis, GERD, erosive conditions, mucosal atrophy",
+          "study": "Clinical studies in atrophic gastritis and GERD show positive effect. Scandinavian research on omega-7 in mucosal atrophies."
+        },
+        {
+          "name": "Triphala",
+          "latin": "Phyllanthus emblica + Terminalia bellirica + Terminalia chebula",
+          "phase": 1,
+          "compounds": "Classic Ayurvedic three-fruit combination. Polyphenols, ellagic acids, tannins, flavonoids. One of the most studied Ayurvedic formulas.",
+          "mechanism": "Antioxidant action (among the highest ORAC values in plants). Gentle laxative effect without irritation. Gut microbiota modulation. Prebiotic effect.",
+          "indication": "Chronic constipation, intestinal dysbiosis, IBS, microbiome recovery after antibiotics",
+          "study": "Peterson et al. (J Altern Complement Med, 2017) — detailed clinical data review. Studies in constipation and dysbiosis."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "section-header",
+      "num": "04",
+      "badge": "KEY RESEARCH",
+      "title": "Scientific Foundation",
+      "subtitle": "Specific publications forming the evidence base — what they prove and where their limitations lie."
+    },
+    {
+      "id": 12,
+      "type": "studies",
+      "title": "SCIENTIFIC BASIS",
+      "subtitle": "Research supporting natural support in GI conditions",
+      "studies": [
+        {
+          "journal": "NEJM, 1998",
+          "finding": "Mastic kills H. pylori",
+          "desc": "Huwez et al. — 1 g/day, 14 days: significant H. pylori colonization reduction in vivo. The study that brought mastic to modern gastroenterology."
+        },
+        {
+          "journal": "Gut, 1982",
+          "finding": "DGL licorice in peptic ulcer",
+          "desc": "Morgan et al. — DGL compared to cimetidine (H2 blocker) in gastric ulcer treatment: comparable efficacy. Excellent tolerability and safety."
+        },
+        {
+          "journal": "Aliment Pharmacol Ther, 2004",
+          "finding": "Aloe in ulcerative colitis — RCT",
+          "desc": "Langmead et al. — double-blind RCT: aloe significantly reduced inflammation in ulcerative colitis compared to placebo."
+        },
+        {
+          "journal": "Drugs, 2001",
+          "finding": "Silymarin — hepatoprotection",
+          "desc": "Saller et al. — meta-analysis of 30 clinical silymarin studies: hepatoprotective and anti-inflammatory effect confirmed. Wide range of applications."
+        },
+        {
+          "journal": "Phytother Res, 2000 and 2008",
+          "finding": "Mechanisms of DGL and chamomile",
+          "desc": "Borrelli & Izzo (2000) — molecular mechanisms of cytoprotectors in peptic ulcer. Shikov et al. (2008) — chamomile: antibacterial activity against H. pylori in vitro."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "evidence",
+      "title": "EVIDENCE BASE",
+      "subtitle": "What is clinically confirmed — and where evidence is limited or mainly in vitro",
+      "strong": [
+        "DGL licorice: cytoprotection and ulcer healing — landmark comparative study vs cimetidine (Gut 1982)",
+        "Aloe (inner leaf): anti-inflammatory and protective action in inflammatory bowel disease — RCT (Langmead 2004)",
+        "Mastic: antibacterial activity against H. pylori in vivo — NEJM 1998",
+        "Silymarin: hepatoprotective effect — systematic review of 30 studies (Saller 2001)"
+      ],
+      "limited": [
+        "No natural agent replaces H. pylori eradication therapy",
+        "Most studies have small sample sizes — large multicenter RCTs are needed",
+        "Triphala and sea buckthorn — traditional use with limited modern clinical database",
+        "Gymnema does not replace insulin or metformin in diabetes"
+      ],
+      "position": "Natural support in GI conditions is a real field with a scientific basis. Most agents have been studied for decades. This is not 'alternative medicine' — it is an adjunct to evidence-based gastroenterology."
+    },
+    {
+      "id": 14,
+      "type": "logic-table",
+      "title": "CONDITION → AGENT → MECHANISM",
+      "subtitle": "The logic of selection by class: each agent addresses a specific pathogenesis link",
+      "intro": "Selection structure — by problem class. Not 'which remedy is for the stomach,' but 'which pathogenesis link needs support.'",
+      "rows": [
+        { "problem": "Thin mucin layer, mucosal erosions (GERD, gastritis)", "plant": "DGL Licorice", "result": "↑ Mucin + PGE2 → restoration of the protective barrier" },
+        { "problem": "Direct epithelial damage from acid / inflammation", "plant": "Aloe (inner leaf)", "result": "Acemannan → protective film + stimulation of growth factors" },
+        { "problem": "H. pylori colonizes the mucosa, causes gastritis", "plant": "Mastic Gum (Chios)", "result": "Bactericidal + urease blockade → reduced colonization" },
+        { "problem": "Spasm, functional pain, motility disturbance", "plant": "Chamomile", "result": "Bisabolol → ↓ inflammation; spasmolysis; H. pylori (adjunct)" }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "mechanism",
+      "step": "5R PROTOCOL · INTEGRATIVE APPROACH",
+      "title": "5 steps from trigger removal to restoration",
+      "intro": "The 5R Protocol (Bland JS, functional medicine) — the classic integrative gastroenterology framework. Not a standalone alternative, but a complement to standard treatment.",
+      "blocks": [
+        { "label": "1. Remove — Eliminate triggers", "desc": "Identify and remove: H. pylori (eradication), NSAIDs without gastroprotection, alcohol, smoking, food triggers, chronic stress. Diagnosis confirmed by EGD." },
+        { "label": "2. Replace — Address deficiencies", "desc": "Pancreatic enzyme replacement therapy (PERT) for exocrine insufficiency. Correction of vitamin deficiencies (D, B12, iron, zinc). PPIs for erosive GERD/gastritis — primary treatment." },
+        { "label": "3. Reinoculate — Restore the microbiome", "desc": "Probiotics (lactobacilli, bifidobacteria) after antibiotic courses. Prebiotics (triphala, dietary fiber). Fermented foods when not contraindicated." },
+        { "label": "4. Repair — Restore the mucosa", "desc": "DGL licorice and aloe — cytoprotection. Sea buckthorn oil — for atrophic conditions. Silymarin — when liver is involved. Omega-3 — anti-inflammatory nutrition." }
+      ],
+      "insight": "5th step — Rebalance: overall lifestyle correction (diet, stress, sleep, physical activity). Chronic GI conditions rarely resolve with a single agent — a systemic approach is needed."
+    },
+    {
+      "id": 16,
+      "type": "disclaimer",
+      "title": "IMPORTANT BEFORE STARTING",
+      "subtitle": "This material is a scientific review for educational purposes",
+      "items": [
+        "This material is for educational purposes only and does not replace a consultation with a qualified physician.",
+        "With GI symptoms — a gastroenterologist consultation and EGD are required when indicated.",
+        "Natural agents are adjuncts to standard treatment, not substitutes.",
+        "Some agents have drug interactions (silymarin — CYP3A4, gymnema — glucose-lowering drugs). Discuss with your doctor.",
+        "Self-administering supplements during pregnancy, breastfeeding, or alongside chronic medications — only after consultation.",
+        "© ProstoNature — Evidence-Based Phytotherapy · prostonature.store"
+      ]
+    }
+  ]
+}

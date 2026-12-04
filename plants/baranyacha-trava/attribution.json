@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Arctostaphylos_pungens_%28Ericaceae%29_-_Ping%C3%BCica.jpg/1280px-Arctostaphylos_pungens_%28Ericaceae%29_-_Ping%C3%BCica.jpg",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arctostaphylos_pungens_(Ericaceae)_-_Ping%C3%BCica.jpg",
+    "width": 5752,
+    "height": 7669,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Planta_ping%C3%BCica_%28Arctostaphylos_pungens%29.jpg/1280px-Planta_ping%C3%BCica_%28Arctostaphylos_pungens%29.jpg",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Planta_ping%C3%BCica_(Arctostaphylos_pungens).jpg",
+    "width": 6205,
+    "height": 6205,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Arctostaphylos_pungens_kz01.jpg/1280px-Arctostaphylos_pungens_kz01.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arctostaphylos_pungens_kz01.jpg",
+    "width": 2892,
+    "height": 3857,
+    "file": "photo-3.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Pointleaf_Manzanita_-_Flickr_-_treegrow.jpg/1280px-Pointleaf_Manzanita_-_Flickr_-_treegrow.jpg",
+    "author": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pointleaf_Manzanita_-_Flickr_-_treegrow.jpg",
+    "width": 3347,
+    "height": 2509,
+    "file": "photo-4.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Manzanitas%2C_yuccas%2C_pines_%2815704448804%29.jpg/1280px-Manzanitas%2C_yuccas%2C_pines_%2815704448804%29.jpg",
+    "author": "Akos Kokai",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manzanitas,_yuccas,_pines_(15704448804).jpg",
+    "width": 3264,
+    "height": 2448,
+    "file": "photo-5.webp"
+  }
+]

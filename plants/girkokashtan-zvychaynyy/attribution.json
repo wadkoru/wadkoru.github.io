@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Horse_chestnut_tree_on_High_Street%2C_Longstowe_-_geograph.org.uk_-_8305792.jpg/1280px-Horse_chestnut_tree_on_High_Street%2C_Longstowe_-_geograph.org.uk_-_8305792.jpg",
+    "author": "David Howard",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Horse_chestnut_tree_on_High_Street,_Longstowe_-_geograph.org.uk_-_8305792.jpg",
+    "width": 1920,
+    "height": 1280,
+    "file": "main.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Aesculus_hippocastanum_654307707.jpg",
+    "author": "kmortimerjones",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_654307707.jpg",
+    "width": 1152,
+    "height": 2048,
+    "file": "photo-2.webp"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Aesculus_hippocastanum_flowers_blooming_at_night%2C_by_baby-bear.org.jpg",
+    "author": "Natalka Ukraine",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_flowers_blooming_at_night,_by_baby-bear.org.jpg",
+    "width": 1200,
+    "height": 1600,
+    "file": "photo-3.webp"
+  }
+]
