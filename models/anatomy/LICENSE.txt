@@ -1,3 +1,7 @@
 BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
 https://dbarchive.biosciencedbc.jp/data/bodyparts3d/
 Моделі спрощені та згруповані за системами для ProstoNature.
+
+nervous.glb: Z-Anatomy (https://www.z-anatomy.com), на основі BodyParts3D,
+CC Attribution-ShareAlike 4.0 International; змінений файл поширюється на тих самих умовах.
+https://creativecommons.org/licenses/by-sa/4.0/
